@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "assetId": "plant_sproutling_s1",
+  "tool": {
+    "blender": "5.2.0 LTS",
+    "mode": "factory-startup disposable import"
+  },
+  "sourceGlbSha256": "e9a4f6ab31461348b903c7204648389494c0f91930e8b29fea7103525fdb93e7",
+  "checks": {
+    "importCompleted": true,
+    "embeddedResourcesOnly": true,
+    "root": "ROOT_plant_sproutling_s1",
+    "dimensionsMeters": [
+      0.49,
+      0.575386,
+      0.49
+    ],
+    "materials": [
+      "MAT_plant_sproutling_s1_body"
+    ],
+    "joints": [],
+    "clips": [],
+    "counts": {
+      "triangles": 348,
+      "materials": 1,
+      "joints": 0,
+      "textures": 0
+    }
+  },
+  "pass": true,
+  "errors": []
+}

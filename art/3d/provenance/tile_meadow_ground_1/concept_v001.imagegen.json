@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "assetId": "tile_meadow_ground_1",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/tile_meadow_ground_1/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "approved_stylized_concept",
+  "prompt": "Use case: stylized-concept\nAsset type: editable Blender modeling concept for the engine-neutral GLB proof asset tile_meadow_ground_1\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the semantic-state reference, tile_meadow_ground_1.png.\nPrimary request: Create an original clean stylized 3D maquette concept for a one-tile Meadow ground module at exactly 1.00 m \u00d7 1.00 m in X/Z and only 0.12 m thick, with the playable top surface at Y=0.\nScene/backdrop: uncluttered matte warm-light-gray studio background; no world environment.\nSubject: one simple square low-profile modular meadow turf tile seen from a gentle three-quarter concept angle, with rounded grass-edge thickness, saturated leaf-green turf, a few tiny embedded daisies and a small amount of direction-neutral soil variation only on the vertical edge. The top must remain broadly walkable, plain, and able to meet seamless neighboring tiles.\nStyle/medium: original handcrafted storybook low-poly 3D game maquette; chunky rounded forms, simple faceted geometry, not pixel art.\nComposition/framing: one isolated full tile, entire square silhouette visible and centered; contact with the studio ground is readable.\nLighting/mood: gentle top-left/NW studio light, warm and optimistic, no hiding shadow.\nColor palette: Plantboy leaf greens, cream flower centers, petal-warm tiny blooms, soil/bark edge brown, restrained plum line accent.\nMaterials/textures: matte turf and soil, no baked cast shadow, no noisy photographic grass.\nText (verbatim): \"\"\nConstraints: Preserve one-meter modular tile semantics; no prop, fence, rock, character, plant larger than a tiny embedded daisy, water, raised mound, extra tile, scenery, text, logo, watermark, platform, third-party character, or copyrighted input. No directional decoration that prevents rotation/seam tiling.\nAvoid: diamond-only sprite treatment, pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism, perspective distortion.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/tiles/tile_meadow_ground_1.png",
+      "role": "semantic_state_reference",
+      "sha256": "239c5a820e17785dbbdbff7d7f5ed1e40c534d986c938b28d97b4d4a19f60c54"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/tile_meadow_ground_1/concept_v001.png",
+    "sha256": "1882ec2e9b54f9410dce538318e67251516411abca4992b967547c08fd89313b"
+  }
+}

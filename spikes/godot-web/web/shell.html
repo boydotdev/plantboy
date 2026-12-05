@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>$GODOT_PROJECT_NAME</title>
+  $GODOT_HEAD_INCLUDE
+  <style>
+    :root { background: #0d181a; color: #e9f2d1; font-family: ui-rounded, system-ui, sans-serif; }
+    html, body, #canvas { height: 100%; width: 100%; margin: 0; border: 0; padding: 0; }
+    body { overflow: hidden; touch-action: none; background: radial-gradient(circle at 50% 30%, #24454a, #0d181a 72%); }
+    #canvas { display: block; outline: none; }
+    #status { position: fixed; inset: 0; display: grid; place-items: center; background: rgba(9, 18, 19, .92); }
+    #status[hidden] { display: none; }
+    #status-card { width: min(28rem, calc(100vw - 3rem)); padding: 1.3rem; border: 1px solid #779f8d; border-radius: 1rem; background: #142c2e; box-shadow: 0 1rem 4rem #0008; }
+    progress { width: 100%; accent-color: #f4b55d; }
+    #status-note { line-height: 1.45; font-size: .95rem; }
+  </style>
+  <script>
+    (() => {
+      "use strict";
+      const shellStartedAt = performance.now();
+      let roundTripOrdinal = 0;
+      // This is intentionally a same-document, same-origin seam. In a future adapter the page
+      // can own the TypeScript Worker/RoomClient and pass only accepted PresentationReadModels
+      // and normalized InputActions across this bridge.
+      window.PlantboyGodotBridge = Object.freeze({
+        protocolVersion: "plantboy-godot-bridge-v1",
+        roundTrip(requestJson, callback) {
+          let request;
+          try {
+            request = JSON.parse(requestJson);
+          } catch {
+            request = { kind: "invalid-request" };
+          }
+          roundTripOrdinal += 1;
+          const response = {
+            kind: "plantboy-godot-bridge-ack",
+            protocolVersion: "plantboy-godot-bridge-v1",
+            requestId: String(request.requestId ?? "missing"),
+            ordinal: roundTripOrdinal,
+            origin: window.location.origin,
+            sameOrigin: true,
+            startupMs: Math.round((performance.now() - shellStartedAt) * 100) / 100,
+            receivedContract: request.contract ?? "unknown"
+          };
+          queueMicrotask(() => callback(JSON.stringify(response)));
+        }
+      });
+    })();
+  </script>
+</head>
+<body>
+  <canvas id="canvas">This browser does not support the canvas element.</canvas>
+  <div id="status" aria-live="polite">
+    <div id="status-card">
+      <strong>Plantboy Godot Web spike</strong>
+      <p id="status-note">Loading the standalone 3D comparison scene…</p>
+      <progress id="status-progress"></progress>
+    </div>
+  </div>
+  <script src="$GODOT_URL"></script>
+  <script>
+    (() => {
+      const status = document.getElementById("status");
+      const note = document.getElementById("status-note");
+      const progress = document.getElementById("status-progress");
+      const config = $GODOT_CONFIG;
+      const engine = new Engine(config);
+      const missing = Engine.getMissingFeatures({ threads: $GODOT_THREADS_ENABLED });
+      const fail = (error) => {
+        console.error(error);
+        note.textContent = error instanceof Error ? error.message : String(error);
+        progress.remove();
+      };
+      if (missing.length > 0) {
+        fail(`Required browser features are unavailable: ${missing.join(", ")}`);
+        return;
+      }
+      engine.startGame({
+        onProgress(current, total) {
+          if (current > 0 && total > 0) {
+            progress.max = total;
+            progress.value = current;
+          } else {
+            progress.removeAttribute("value");
+          }
+        }
+      }).then(() => status.setAttribute("hidden", ""), fail);
+    })();
+  </script>
+</body>
+</html>

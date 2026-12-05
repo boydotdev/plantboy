@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "assetId": "plant_sproutling_husk",
+  "exportProfile": "plantboy_gltf_core_v1",
+  "validator": {
+    "package": "gltf-validator",
+    "version": "2.0.0-dev.3.10",
+    "report": {
+      "uri": "plant_sproutling_husk_lod0.glb",
+      "mimeType": "model/gltf-binary",
+      "validatorVersion": "2.0.0-dev.3.10",
+      "issues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 0,
+        "numHints": 0,
+        "messages": [],
+        "truncated": false
+      },
+      "info": {
+        "version": "2.0",
+        "generator": "Khronos glTF Blender I/O v5.2.39",
+        "resources": [
+          {
+            "pointer": "/buffers/0",
+            "mimeType": "application/gltf-buffer",
+            "storage": "glb",
+            "byteLength": 18216
+          }
+        ],
+        "animationCount": 0,
+        "materialCount": 1,
+        "hasMorphTargets": false,
+        "hasSkins": false,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 4,
+        "totalVertexCount": 480,
+        "totalTriangleCount": 220,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 3
+      }
+    }
+  },
+  "contract": {
+    "pass": true,
+    "errors": [],
+    "dimensionsMeters": [
+      0.7,
+      0.72557,
+      0.7
+    ],
+    "bounds": {
+      "min": [
+        -0.3499999940395355,
+        0,
+        -0.3499999940395355
+      ],
+      "max": [
+        0.3499999940395355,
+        0.7255698844395424,
+        0.3499999940395355
+      ],
+      "dimensions": [
+        0.699999988079071,
+        0.7255698844395424,
+        0.699999988079071
+      ]
+    },
+    "counts": {
+      "triangles": 220,
+      "materials": 1,
+      "textures": 0,
+      "joints": 0
+    },
+    "lodExempt": true,
+    "glbSha256": "6aa1e70b5bd8f50dafe3a5e3e770dbbebde5a6f910464319961efd5394fb02e9"
+  }
+}

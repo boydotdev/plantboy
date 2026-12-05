@@ -1,0 +1,15 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist",
+    "tsBuildInfoFile": "dist/.tsbuildinfo",
+    "lib": ["ES2024"]
+  },
+  "references": [
+    { "path": "../contracts" },
+    { "path": "../content" }
+  ],
+  "include": ["src/**/*.ts"]
+}

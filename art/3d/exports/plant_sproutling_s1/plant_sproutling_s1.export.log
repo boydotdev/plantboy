@@ -1,0 +1,10 @@
+asset_id=plant_sproutling_s1
+blender=5.2.0 LTS
+export_profile=plantboy_gltf_core_v1
+format=glTF 2.0 Binary (.glb)
+axes=+Y up, +Z forward, right-handed
+compression=none
+lod_exempt=true
+dimensions_meters=[0.49, 0.575386, 0.49]
+source=art/3d/source/plant_sproutling_s1/plant_sproutling_s1.blend
+output=art/3d/exports/plant_sproutling_s1/plant_sproutling_s1_lod0.glb

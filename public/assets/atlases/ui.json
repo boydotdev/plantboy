@@ -1,0 +1,1629 @@
+{
+  "frames": {
+    "ui_badge": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "chrome",
+        "badge"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_button_normal": {
+      "frame": {
+        "x": 50,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "button",
+        "normal"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_button_pressed": {
+      "frame": {
+        "x": 99,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "button",
+        "pressed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_card_frame_common": {
+      "frame": {
+        "x": 148,
+        "y": 1,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9921875
+      },
+      "anchorX": 48,
+      "anchorY": 127,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "card-frame",
+        "rarity",
+        "common"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_card_frame_epic": {
+      "frame": {
+        "x": 245,
+        "y": 1,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9921875
+      },
+      "anchorX": 48,
+      "anchorY": 127,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "card-frame",
+        "rarity",
+        "epic"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_card_frame_legendary": {
+      "frame": {
+        "x": 342,
+        "y": 1,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9921875
+      },
+      "anchorX": 48,
+      "anchorY": 127,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "card-frame",
+        "rarity",
+        "legendary"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_card_frame_rare": {
+      "frame": {
+        "x": 439,
+        "y": 1,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      },
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9921875
+      },
+      "anchorX": 48,
+      "anchorY": 127,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "card-frame",
+        "rarity",
+        "rare"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_compact": {
+      "frame": {
+        "x": 536,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "chrome",
+        "compact"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_cursor_focus": {
+      "frame": {
+        "x": 585,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "chrome",
+        "cursor_focus"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_cursor_harvest": {
+      "frame": {
+        "x": 634,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "cursor",
+        "harvest"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_cursor_plant": {
+      "frame": {
+        "x": 659,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "cursor",
+        "plant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_cursor_shovel": {
+      "frame": {
+        "x": 684,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "cursor",
+        "shovel"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_cursor_water": {
+      "frame": {
+        "x": 709,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "cursor",
+        "water"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_droplet_arrow": {
+      "frame": {
+        "x": 734,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "off-screen",
+        "warning"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_festival_bell_f1": {
+      "frame": {
+        "x": 783,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "festival-bell",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_festival_bell_f2": {
+      "frame": {
+        "x": 832,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "festival-bell",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_festival_bell_f3": {
+      "frame": {
+        "x": 881,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "festival-bell",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_generation_frame": {
+      "frame": {
+        "x": 930,
+        "y": 1,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "chrome",
+        "generation_frame"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_hazard_forecast_1": {
+      "frame": {
+        "x": 1,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "hazard-forecast",
+        "1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_hazard_forecast_2": {
+      "frame": {
+        "x": 50,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "hazard-forecast",
+        "2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_hazard_forecast_3": {
+      "frame": {
+        "x": 99,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "hazard-forecast",
+        "3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_hazard_forecast_4": {
+      "frame": {
+        "x": 148,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "hazard-forecast",
+        "4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_hazard_forecast_5": {
+      "frame": {
+        "x": 197,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "hazard-forecast",
+        "5"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_hazard_forecast_6": {
+      "frame": {
+        "x": 246,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "hazard-forecast",
+        "6"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_mobile": {
+      "frame": {
+        "x": 295,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "chrome",
+        "mobile"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_number_backplate": {
+      "frame": {
+        "x": 344,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "chrome",
+        "number_backplate"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_panel_9slice": {
+      "frame": {
+        "x": 393,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "panel",
+        "9-slice"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_quota_bar_left": {
+      "frame": {
+        "x": 442,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "quota",
+        "left"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_quota_bar_mid": {
+      "frame": {
+        "x": 491,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "quota",
+        "mid"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_quota_bar_right": {
+      "frame": {
+        "x": 540,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "quota",
+        "right"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_quota_shimmer_f1": {
+      "frame": {
+        "x": 589,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "quota",
+        "shimmer",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_quota_shimmer_f2": {
+      "frame": {
+        "x": 638,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "quota",
+        "shimmer",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_quota_shimmer_f3": {
+      "frame": {
+        "x": 687,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "quota",
+        "shimmer",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_quota_shimmer_f4": {
+      "frame": {
+        "x": 736,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "quota",
+        "shimmer",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_reward_frame": {
+      "frame": {
+        "x": 785,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "chrome",
+        "reward_frame"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_room_code_ornament": {
+      "frame": {
+        "x": 834,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "chrome",
+        "room_code_ornament"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_room_code_plaque": {
+      "frame": {
+        "x": 883,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "room",
+        "code"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_slot_danger": {
+      "frame": {
+        "x": 932,
+        "y": 130,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "slot",
+        "danger"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_slot_empty": {
+      "frame": {
+        "x": 1,
+        "y": 179,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "slot",
+        "empty"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_slot_locked": {
+      "frame": {
+        "x": 50,
+        "y": 179,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "slot",
+        "locked"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_slot_selected": {
+      "frame": {
+        "x": 99,
+        "y": 179,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "slot",
+        "selected"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_target_marker": {
+      "frame": {
+        "x": 148,
+        "y": 179,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 16,
+      "anchorY": 16,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "targeting",
+        "selection"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_vitality_leaf_amber": {
+      "frame": {
+        "x": 181,
+        "y": 179,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "vitality",
+        "amber"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_vitality_leaf_full": {
+      "frame": {
+        "x": 230,
+        "y": 179,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "vitality",
+        "full"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "ui_vitality_leaf_red": {
+      "frame": {
+        "x": 279,
+        "y": 179,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 24,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "ui",
+        "vitality",
+        "red"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "ui.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {
+    "ui_quota_shimmer": {
+      "atlas": "ui",
+      "frames": [
+        "ui_quota_shimmer_f1",
+        "ui_quota_shimmer_f2",
+        "ui_quota_shimmer_f3",
+        "ui_quota_shimmer_f4"
+      ],
+      "fps": 12,
+      "frameDurationMs": 83,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "ui_festival_bell": {
+      "atlas": "ui",
+      "frames": [
+        "ui_festival_bell_f1",
+        "ui_festival_bell_f2",
+        "ui_festival_bell_f3"
+      ],
+      "fps": 8,
+      "frameDurationMs": 125,
+      "direction": null,
+      "loop": false,
+      "collision": null,
+      "footprint": null
+    }
+  }
+}

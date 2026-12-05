@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "method": {
+    "uncompressed": "sum of non-source-map files emitted by Godot Web export",
+    "gzip": "gzip level 9 for each file independently (mtime=0)",
+    "brotli": "Brotli quality 11 for each file independently",
+    "caveat": "Transfer encoding is a server decision; these are reproducible payload accounting values, not an HTTP capture."
+  },
+  "totals": {
+    "files": 7,
+    "bytes": 39980310,
+    "gzipBytes": 10250859,
+    "brotliBytes": 7272446
+  },
+  "files": [
+    {
+      "file": "index.audio.position.worklet.js",
+      "bytes": 2973,
+      "gzipBytes": 1161,
+      "brotliBytes": 895,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    {
+      "file": "index.audio.worklet.js",
+      "bytes": 7298,
+      "gzipBytes": 2194,
+      "brotliBytes": 1820,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    {
+      "file": "index.html",
+      "bytes": 4030,
+      "gzipBytes": 1833,
+      "brotliBytes": 1414,
+      "sha256": "1d71ab6caae7f71676f90c13b363a5c65a2e5ee46604164295b2e68602abd089"
+    },
+    {
+      "file": "index.js",
+      "bytes": 279815,
+      "gzipBytes": 68470,
+      "brotliBytes": 59857,
+      "sha256": "68586d6daafc93c6e697b3fb258976874aa7459b8931165ebb1dc3c9614cc42c"
+    },
+    {
+      "file": "index.pck",
+      "bytes": 151660,
+      "gzipBytes": 103373,
+      "brotliBytes": 94466,
+      "sha256": "bf185464cb2989784790a8bc4b041413e6359a07e4c63563aed9f4f6c3b3daff"
+    },
+    {
+      "file": "index.png",
+      "bytes": 21443,
+      "gzipBytes": 19328,
+      "brotliBytes": 19366,
+      "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+    },
+    {
+      "file": "index.wasm",
+      "bytes": 39513091,
+      "gzipBytes": 10054500,
+      "brotliBytes": 7094628,
+      "sha256": "35116f68540ac41acf7d71ea457added91b5e960a9cca3e2acc72918eaf01277"
+    }
+  ]
+}

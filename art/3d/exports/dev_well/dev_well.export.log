@@ -1,0 +1,10 @@
+asset_id=dev_well
+blender=5.2.0 LTS
+export_profile=plantboy_gltf_core_v1
+format=glTF 2.0 Binary (.glb)
+axes=+Y up, +Z forward, right-handed
+compression=none
+lod_exempt=true
+dimensions_meters=[1.01, 1.185, 0.98]
+source=art/3d/source/dev_well/dev_well.blend
+output=art/3d/exports/dev_well/dev_well_lod0.glb

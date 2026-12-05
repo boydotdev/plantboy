@@ -1,0 +1,46 @@
+{
+  "fixtureId": "PB-ENGINE-COMPARE-1",
+  "durationSeconds": 120,
+  "phaseWindows": [
+    {
+      "fromSeconds": 0,
+      "toSeconds": 30,
+      "events": [
+        "keyboard movement alternates cardinal directions every 2 seconds",
+        "contextual action at 2 Hz",
+        "zoom levels 2, 3, 4, 2 at seconds 6, 12, 18, 24"
+      ]
+    },
+    {
+      "fromSeconds": 30,
+      "toSeconds": 60,
+      "events": [
+        "pointer path across 3 by 3 starter plots at 10 Hz",
+        "pointer clicks at 2 Hz",
+        "wheel zoom step every 5 seconds"
+      ]
+    },
+    {
+      "fromSeconds": 60,
+      "toSeconds": 90,
+      "events": [
+        "touch virtual-stick samples at 20 Hz",
+        "touch taps at 2 Hz",
+        "one pinch zoom, 750 ms healthy-uproot hold, and two-finger emote per 10-second block"
+      ]
+    },
+    {
+      "fromSeconds": 90,
+      "toSeconds": 120,
+      "events": [
+        "mixed camera path with hazards, warnings, vfx, palette-swapped actors, pickups, and urgent-target indicators",
+        "pan direction rotates every 5 seconds"
+      ]
+    }
+  ],
+  "liveAuthoritySubpass": {
+    "requiredForAcceptance": true,
+    "physicalInputToPhotonCapture": true,
+    "deviceAndCaptureMustBeRecorded": true
+  }
+}

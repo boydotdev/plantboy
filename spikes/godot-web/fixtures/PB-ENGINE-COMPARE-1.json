@@ -1,0 +1,67 @@
+{
+  "fixture": "PB-ENGINE-COMPARE-1",
+  "schemaVersion": 1,
+  "purpose": "Godot Web vertical-spike render workload; not a migration qualification result.",
+  "authorityBoundary": {
+    "implementationBaseline": "abef6155172667ff68bc445ff1083c342749b1b5",
+    "requestedSeed": "engine-migration-scope-v1",
+    "sampleIntervalMs": 50,
+    "presentationDelayMs": {
+      "solo": 33,
+      "roomShaped": 100
+    },
+    "composition": "render-only-composition",
+    "note": "The Godot spike does not become an authority. The baseline authority currently rejects the required literal seed because it accepts exactly five lowercase ASCII words; capture-authority-fixture.ts records that blocked provenance and accepts an explicit replacement only after it is approved."
+  },
+  "world": {
+    "tileColumns": 14,
+    "tileRows": 10,
+    "walkableTiles": 140,
+    "initialZoom": 2,
+    "staticRecords": {
+      "ground": 140,
+      "plot": 9,
+      "structure": 1,
+      "selection": 1,
+      "warning": 1,
+      "urgentTarget": 1,
+      "shadowMarkers": 4
+    }
+  },
+  "tiers": {
+    "L40": {
+      "actor": 2,
+      "plant": 25,
+      "device": 6,
+      "hazard": 3,
+      "pickup": 2,
+      "vfx": 1,
+      "indicator": 1,
+      "totalDynamic": 40
+    },
+    "L100": {
+      "actor": 4,
+      "plant": 60,
+      "device": 16,
+      "hazard": 8,
+      "pickup": 4,
+      "vfx": 4,
+      "indicator": 4,
+      "totalDynamic": 100
+    }
+  },
+  "inputTrace": {
+    "durationSeconds": 120,
+    "phases": [
+      "0-30: cardinal keyboard movement every 2 seconds; contextual action at 2 Hz; zoom 2/3/4/2 at 6/12/18/24 seconds.",
+      "30-60: pointer across starter plots at 10 Hz; clicks at 2 Hz; wheel zoom every 5 seconds.",
+      "60-90: virtual-stick samples at 20 Hz; taps at 2 Hz; pinch, healthy-uproot hold, and two-finger emote once per 10-second block.",
+      "90-120: mixed camera path with hazards, warnings, VFX, palette swaps, pickups, and urgent targets; rotate pan direction every 5 seconds."
+    ]
+  },
+  "instrumentation": {
+    "frameIntervals": "display-loop process deltas retained for the current 120-second window; p95/p99, long (>33.333 ms), and severe (>50 ms) are diagnostic only.",
+    "inputLatency": "Godot input-callback-to-next-display-loop diagnostic; it is not physical input-to-photon latency.",
+    "requiredBeforeQualification": "Three paired runs per backend, five cold starts, raw timestamps, exact environment manifest, real Android Chromium and Mobile Safari hardware, and physical 240 fps-or-better input-to-photon capture."
+  }
+}

@@ -1,0 +1,23 @@
+.git
+.gitignore
+node_modules
+**/node_modules
+dist
+dist-types
+**/dist
+**/dist-types
+coverage
+data
+.env
+.env.*
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+npm-debug.log*
+
+# The retired Godot 4.7.1 experiment remains in Git for audit/requalification history only.
+# Exclude its source, fixtures, and Web payload from the production Docker context.
+engine/godot
+apps/web/vendor/godot
+spikes/godot-web
+reports/engine-comparison

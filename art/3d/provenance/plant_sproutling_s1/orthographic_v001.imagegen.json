@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "assetId": "plant_sproutling_s1",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/plant_sproutling_s1/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "orthographic_modeling_reference",
+  "prompt": "Use case: stylized-concept\nAsset type: orthographic modeling reference sheet for the engine-neutral GLB proof asset plant_sproutling_s1\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the current native sprite semantic reference, plant_sproutling_s1.png; Image 4 is the approved identity concept, concept_v001.png.\nPrimary request: Produce one coherent five-view model sheet for exactly the same original Sproutling sprout in Image 4 for Blender modeling, at 0.48 m wide \u00d7 0.42 m tall \u00d7 0.48 m deep.\nScene/backdrop: single solid warm-light-gray background with a thin common ground/contact line only.\nSubject: same small round leaf-green sprout body, exactly two fresh crown leaves, same two dot eyes, and same compact soil-contact base.\nStyle/medium: clean original stylized low-poly 3D model sheet, not pixel art or photorealism.\nComposition/framing: front, back, left, right, and top orthographic views only; same neutral upright pose, equal scale, same proportions, same leaf count, same face placement/material boundaries, and aligned contact lines in each view.\nLighting/mood: flat neutral studio lighting with no cast shadows.\nColor palette: Plantboy leaf green, soil brown, cream highlights, restrained plum accent.\nMaterials/textures: matte leaf and soft rough soil.\nText (verbatim): \"\"\nConstraints: Preserve Image 4 identity exactly; full silhouette per view; no labels, captions, arrows, measurements, text, logo, watermark, platform, turntable, extra props, extra characters, scenery, third-party characters, or copyrighted inputs.\nAvoid: perspective, flower/fruit additions, mature/wilt/husk details, pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/plants/plant_sproutling_s1.png",
+      "role": "semantic_state_reference",
+      "sha256": "a024857db42c7dccc45cb78db98b3a9dbd49ad391f9bdcf6ca51cf8a9f91bdde"
+    },
+    {
+      "path": "art/3d/concepts/plant_sproutling_s1/concept_v001.png",
+      "role": "identity_reference",
+      "sha256": "e009b56029dc8e24895ddc2fb186ab755d233aaae6dd9b284ea1d702f9fc122f"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/plant_sproutling_s1/orthographic_v001.png",
+    "sha256": "36e590931e7ecbf5e150bd4023e74f9a10df2abfb7629d2bd5e2672d0a43587e"
+  }
+}

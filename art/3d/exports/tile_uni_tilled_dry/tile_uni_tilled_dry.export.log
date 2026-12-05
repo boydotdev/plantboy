@@ -1,0 +1,10 @@
+asset_id=tile_uni_tilled_dry
+blender=5.2.0 LTS
+export_profile=plantboy_gltf_core_v1
+format=glTF 2.0 Binary (.glb)
+axes=+Y up, +Z forward, right-handed
+compression=none
+lod_exempt=true
+dimensions_meters=[1.0, 0.1, 1.0]
+source=art/3d/source/tile_uni_tilled_dry/tile_uni_tilled_dry.blend
+output=art/3d/exports/tile_uni_tilled_dry/tile_uni_tilled_dry_lod0.glb

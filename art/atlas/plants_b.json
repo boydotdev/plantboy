@@ -1,0 +1,3312 @@
+{
+  "frames": {
+    "plant_chimebloom_damaged": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_chimebloom_empowered": {
+      "frame": {
+        "x": 34,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_chimebloom_husk": {
+      "frame": {
+        "x": 67,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_chimebloom_s1": {
+      "frame": {
+        "x": 100,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_chimebloom_s2": {
+      "frame": {
+        "x": 133,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_chimebloom_s3": {
+      "frame": {
+        "x": 166,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_chimebloom_s4": {
+      "frame": {
+        "x": 199,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_chimebloom_s4b": {
+      "frame": {
+        "x": 232,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_chimebloom_seed": {
+      "frame": {
+        "x": 265,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_chimebloom_wilt": {
+      "frame": {
+        "x": 298,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "chimebloom",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_damaged": {
+      "frame": {
+        "x": 331,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_empowered": {
+      "frame": {
+        "x": 364,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_husk": {
+      "frame": {
+        "x": 397,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_s1": {
+      "frame": {
+        "x": 430,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_s2": {
+      "frame": {
+        "x": 463,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_s3": {
+      "frame": {
+        "x": 496,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_s4": {
+      "frame": {
+        "x": 529,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_s4b": {
+      "frame": {
+        "x": 562,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_seed": {
+      "frame": {
+        "x": 595,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_crownrose_wilt": {
+      "frame": {
+        "x": 628,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "crownrose",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_damaged": {
+      "frame": {
+        "x": 661,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_empowered": {
+      "frame": {
+        "x": 694,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_husk": {
+      "frame": {
+        "x": 727,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_s1": {
+      "frame": {
+        "x": 760,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_s2": {
+      "frame": {
+        "x": 793,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_s3": {
+      "frame": {
+        "x": 826,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_s4": {
+      "frame": {
+        "x": 859,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_s4b": {
+      "frame": {
+        "x": 892,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_seed": {
+      "frame": {
+        "x": 925,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_emberchili_wilt": {
+      "frame": {
+        "x": 958,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "emberchili",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_damaged": {
+      "frame": {
+        "x": 991,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_empowered": {
+      "frame": {
+        "x": 1,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_husk": {
+      "frame": {
+        "x": 34,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_s1": {
+      "frame": {
+        "x": 67,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_s2": {
+      "frame": {
+        "x": 100,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_s3": {
+      "frame": {
+        "x": 133,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_s4": {
+      "frame": {
+        "x": 166,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_s4b": {
+      "frame": {
+        "x": 199,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_seed": {
+      "frame": {
+        "x": 232,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_frostfern_wilt": {
+      "frame": {
+        "x": 265,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "frostfern",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_carried": {
+      "frame": {
+        "x": 298,
+        "y": 50,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "plant",
+        "moonmelon",
+        "carry"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_damaged": {
+      "frame": {
+        "x": 323,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_dropped_f1": {
+      "frame": {
+        "x": 356,
+        "y": 50,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "anchorX": 16,
+      "anchorY": 27,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "plant",
+        "moonmelon",
+        "dropped"
+      ],
+      "direction": null,
+      "timingMs": 140
+    },
+    "plant_moonmelon_dropped_f2": {
+      "frame": {
+        "x": 389,
+        "y": 50,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.84375
+      },
+      "anchorX": 16,
+      "anchorY": 27,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "plant",
+        "moonmelon",
+        "dropped"
+      ],
+      "direction": null,
+      "timingMs": 140
+    },
+    "plant_moonmelon_empowered": {
+      "frame": {
+        "x": 422,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_husk": {
+      "frame": {
+        "x": 455,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_s1": {
+      "frame": {
+        "x": 488,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_s2": {
+      "frame": {
+        "x": 521,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_s3": {
+      "frame": {
+        "x": 554,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_s4": {
+      "frame": {
+        "x": 587,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_s4b": {
+      "frame": {
+        "x": 620,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_seed": {
+      "frame": {
+        "x": 653,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_moonmelon_wilt": {
+      "frame": {
+        "x": 686,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "moonmelon",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_damaged": {
+      "frame": {
+        "x": 719,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_empowered": {
+      "frame": {
+        "x": 752,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_husk": {
+      "frame": {
+        "x": 785,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_s1": {
+      "frame": {
+        "x": 818,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_s2": {
+      "frame": {
+        "x": 851,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_s3": {
+      "frame": {
+        "x": 884,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_s4": {
+      "frame": {
+        "x": 917,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_s4b": {
+      "frame": {
+        "x": 950,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_seed": {
+      "frame": {
+        "x": 983,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_prickleberry_wilt": {
+      "frame": {
+        "x": 1,
+        "y": 99,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "prickleberry",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_chimebloom": {
+      "frame": {
+        "x": 34,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "chimebloom"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_crownrose": {
+      "frame": {
+        "x": 59,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "crownrose"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_dewdrop_radish": {
+      "frame": {
+        "x": 84,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "dewdrop_radish"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_emberchili": {
+      "frame": {
+        "x": 109,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "emberchili"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_frostfern": {
+      "frame": {
+        "x": 134,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "frostfern"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_glowcap": {
+      "frame": {
+        "x": 159,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "glowcap"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_honeyroot": {
+      "frame": {
+        "x": 184,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "honeyroot"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_moonmelon": {
+      "frame": {
+        "x": 209,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "moonmelon"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_prickleberry": {
+      "frame": {
+        "x": 234,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "prickleberry"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_puffbean": {
+      "frame": {
+        "x": 259,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "puffbean"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_sproutling": {
+      "frame": {
+        "x": 284,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "sproutling"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "produce_sunpetal": {
+      "frame": {
+        "x": 309,
+        "y": 99,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9583333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 23,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "produce",
+        "sunpetal"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "plants_b.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {
+    "plant_prickleberry_growth": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_prickleberry_s1",
+        "plant_prickleberry_s2",
+        "plant_prickleberry_s3",
+        "plant_prickleberry_s4",
+        "plant_prickleberry_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_prickleberry_condition": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_prickleberry_s4",
+        "plant_prickleberry_wilt",
+        "plant_prickleberry_damaged",
+        "plant_prickleberry_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_chimebloom_growth": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_chimebloom_s1",
+        "plant_chimebloom_s2",
+        "plant_chimebloom_s3",
+        "plant_chimebloom_s4",
+        "plant_chimebloom_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_chimebloom_condition": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_chimebloom_s4",
+        "plant_chimebloom_wilt",
+        "plant_chimebloom_damaged",
+        "plant_chimebloom_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_emberchili_growth": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_emberchili_s1",
+        "plant_emberchili_s2",
+        "plant_emberchili_s3",
+        "plant_emberchili_s4",
+        "plant_emberchili_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_emberchili_condition": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_emberchili_s4",
+        "plant_emberchili_wilt",
+        "plant_emberchili_damaged",
+        "plant_emberchili_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_frostfern_growth": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_frostfern_s1",
+        "plant_frostfern_s2",
+        "plant_frostfern_s3",
+        "plant_frostfern_s4",
+        "plant_frostfern_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_frostfern_condition": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_frostfern_s4",
+        "plant_frostfern_wilt",
+        "plant_frostfern_damaged",
+        "plant_frostfern_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_moonmelon_growth": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_moonmelon_s1",
+        "plant_moonmelon_s2",
+        "plant_moonmelon_s3",
+        "plant_moonmelon_s4",
+        "plant_moonmelon_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_moonmelon_condition": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_moonmelon_s4",
+        "plant_moonmelon_wilt",
+        "plant_moonmelon_damaged",
+        "plant_moonmelon_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_crownrose_growth": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_crownrose_s1",
+        "plant_crownrose_s2",
+        "plant_crownrose_s3",
+        "plant_crownrose_s4",
+        "plant_crownrose_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_crownrose_condition": {
+      "atlas": "plants_b",
+      "frames": [
+        "plant_crownrose_s4",
+        "plant_crownrose_wilt",
+        "plant_crownrose_damaged",
+        "plant_crownrose_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    }
+  }
+}

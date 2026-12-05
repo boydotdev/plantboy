@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "0.1.0",
+  "assetId": "dev_well",
+  "kind": "regular_structure",
+  "budgetClass": "regular_structure",
+  "source2dAssetIds": [
+    "dev_well_f1",
+    "dev_well_f2"
+  ],
+  "source2dAnimationIds": [
+    "dev_well"
+  ],
+  "unit": "meter",
+  "axes": {
+    "up": "+Y",
+    "forward": "+Z",
+    "handedness": "right"
+  },
+  "dimensionsMeters": [
+    1.01,
+    1.185,
+    0.98
+  ],
+  "heightSteps": 3,
+  "pivot": {
+    "kind": "tile_anchor",
+    "translation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "footprint": {
+    "anchorTile": [
+      0,
+      0
+    ],
+    "tiles": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "collision": {
+    "authority": "presentation_only",
+    "shape": "cylinder",
+    "center": [
+      0,
+      0.34,
+      0
+    ],
+    "radius": 0.48,
+    "height": 0.68
+  },
+  "materials": [
+    {
+      "role": "stone",
+      "name": "MAT_dev_well_stone"
+    },
+    {
+      "role": "wood",
+      "name": "MAT_dev_well_wood"
+    }
+  ],
+  "textures": [],
+  "rig": null,
+  "clips": [],
+  "sockets": [
+    {
+      "name": "SOCKET_bucket",
+      "parent": "ROOT_dev_well",
+      "purpose": "bucket attachment"
+    },
+    {
+      "name": "SOCKET_water_surface",
+      "parent": "ROOT_dev_well",
+      "purpose": "water surface effect origin"
+    }
+  ],
+  "lodExempt": true,
+  "lods": [
+    {
+      "level": 0,
+      "file": "art/3d/exports/dev_well/dev_well_lod0.glb",
+      "screenHeightCssPx": {
+        "minimum": 0
+      },
+      "appliesAt": [
+        "at_least_96",
+        "40_to_95",
+        "below_40"
+      ],
+      "triangleCount": 352
+    }
+  ],
+  "provenance": "art/3d/provenance/dev_well/orthographic_v001.imagegen.json",
+  "rights": {
+    "status": "project_original",
+    "approved": true,
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "sha256": {
+    "styleReference": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4",
+    "keyArtReference": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520",
+    "semanticStateReference": "2dbf776bf76b6c2e70c803a7cdf3c1b3d35aea294d59eb3f1d555ba10951d09f",
+    "concept": "e6d11356ddf6188613a4fe85d31cbc5a929f8309cd1432928043f4da3b41847e",
+    "orthographic": "9290aed6a3fc6576365e5d827c02b6e64e5b3f989b467c67b807e66a797692b8",
+    "sourceBlend": "d17121d6db514452d9e9dbc6cedbd5da40e6dc560e97c5f27d25c22054c291c4",
+    "lod0Glb": "f2c376305a2b9e61c8f93442a8fec8636195b613b8b86b620dcb98b64a851f7a",
+    "validationReport": "0236ba95675fa5948b90a1c7f1498e61d694ff4cd97ca1f6a8e54dd73793f7ad",
+    "roundTripReport": "4d5b5ca42bf4836b86f040df47b0447bfeb8f4423056362ef5d5979e3bf910b5"
+  },
+  "measured": {
+    "triangles": 352,
+    "materials": 2,
+    "textures": 0,
+    "joints": 0
+  },
+  "roundTripReport": "art/3d/exports/dev_well/dev_well.roundtrip.json"
+}

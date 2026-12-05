@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "assetId": "plant_sproutling_wilt",
+  "tool": {
+    "blender": "5.2.0 LTS",
+    "mode": "factory-startup disposable import"
+  },
+  "sourceGlbSha256": "c1a0ccc077759bebf22a56451583f4b59391de871c38a84f2104fb4d87104dbb",
+  "checks": {
+    "importCompleted": true,
+    "embeddedResourcesOnly": true,
+    "root": "ROOT_plant_sproutling_wilt",
+    "dimensionsMeters": [
+      0.735248,
+      0.751082,
+      0.72
+    ],
+    "materials": [
+      "MAT_plant_sproutling_wilt_body"
+    ],
+    "joints": [],
+    "clips": [],
+    "counts": {
+      "triangles": 348,
+      "materials": 1,
+      "joints": 0,
+      "textures": 0
+    }
+  },
+  "pass": true,
+  "errors": []
+}

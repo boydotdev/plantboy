@@ -1,0 +1,24 @@
+; Plantboy's presentation-only browser renderer candidate.
+; Simulation, input, networking, persistence, and clocks remain in TypeScript.
+config_version=5
+
+[application]
+config/name="Plantboy Godot Browser Renderer"
+run/main_scene="res://src/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[display]
+
+[display/window]
+size/viewport_width=1280
+size/viewport_height=720
+size/window_width_override=1280
+size/window_height_override=720
+stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=0
+environment/defaults/default_clear_color=Color(0.051, 0.094, 0.102, 1)

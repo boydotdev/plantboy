@@ -1,0 +1,427 @@
+{
+  "frames": {
+    "tile_frostfield_decor_crystal": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "decor",
+        "crystal"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_frostfield_decor_frost_stone": {
+      "frame": {
+        "x": 34,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "decor",
+        "frost_stone"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_frostfield_decor_ice_bush": {
+      "frame": {
+        "x": 67,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "decor",
+        "ice_bush"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_frostfield_decor_snowy_fern": {
+      "frame": {
+        "x": 100,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "decor",
+        "snowy_fern"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_frostfield_ground_1": {
+      "frame": {
+        "x": 133,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_frostfield_ground_2": {
+      "frame": {
+        "x": 166,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_frostfield_ground_3": {
+      "frame": {
+        "x": 199,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_frostfield_ground_4": {
+      "frame": {
+        "x": 232,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_frostfield_node_ice_crystal_f1": {
+      "frame": {
+        "x": 265,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "resource-node",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "resource-node",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_frostfield_node_ice_crystal_f2": {
+      "frame": {
+        "x": 298,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "resource-node",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "frostfield",
+        "resource-node",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "tiles_frostfield.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {
+    "tile_frostfield_node_ice_crystal": {
+      "atlas": "tiles_frostfield",
+      "frames": [
+        "tile_frostfield_node_ice_crystal_f1",
+        "tile_frostfield_node_ice_crystal_f2"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "resource-node",
+        "walkable": true
+      },
+      "footprint": null
+    }
+  }
+}

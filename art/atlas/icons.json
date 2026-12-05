@@ -1,0 +1,2334 @@
+{
+  "frames": {
+    "emote_alert": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "emote",
+        "alert"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "emote_bee": {
+      "frame": {
+        "x": 18,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "emote",
+        "bee"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "emote_bloom": {
+      "frame": {
+        "x": 35,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "emote",
+        "bloom"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "emote_celebrate": {
+      "frame": {
+        "x": 52,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "emote",
+        "celebrate"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "emote_panic": {
+      "frame": {
+        "x": 69,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "emote",
+        "panic"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "emote_run": {
+      "frame": {
+        "x": 86,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "emote",
+        "run"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "emote_thirst": {
+      "frame": {
+        "x": 103,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "emote",
+        "thirst"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "emote_thumbs_up": {
+      "frame": {
+        "x": 120,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "emote",
+        "thumbs_up"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_bee_line": {
+      "frame": {
+        "x": 137,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "bee_line"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_big_can": {
+      "frame": {
+        "x": 162,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "big_can"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_bloom_bank": {
+      "frame": {
+        "x": 187,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "bloom_bank"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_chain_harvest": {
+      "frame": {
+        "x": 212,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "chain_harvest"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_crown_of_seasons": {
+      "frame": {
+        "x": 237,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "crown_of_seasons"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_deep_roots": {
+      "frame": {
+        "x": 262,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "deep_roots"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_gnome_union": {
+      "frame": {
+        "x": 287,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "gnome_union"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_golden_hour": {
+      "frame": {
+        "x": 312,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "golden_hour"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_green_fingers": {
+      "frame": {
+        "x": 337,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "green_fingers"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_long_arms": {
+      "frame": {
+        "x": 362,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "long_arms"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_morning_dew": {
+      "frame": {
+        "x": 387,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "morning_dew"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_mulch_layer": {
+      "frame": {
+        "x": 412,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "mulch_layer"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_overplanter": {
+      "frame": {
+        "x": 437,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "overplanter"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_perennial_pact": {
+      "frame": {
+        "x": 462,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "perennial_pact"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_photosynthesis_overdrive": {
+      "frame": {
+        "x": 487,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "photosynthesis_overdrive"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_pocket_sprinkler": {
+      "frame": {
+        "x": 512,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "pocket_sprinkler"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_rich_compost": {
+      "frame": {
+        "x": 537,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "rich_compost"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_rot_alchemy": {
+      "frame": {
+        "x": 562,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "rot_alchemy"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_second_wind": {
+      "frame": {
+        "x": 587,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "second_wind"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_shoo": {
+      "frame": {
+        "x": 612,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "shoo"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_storm_cellar": {
+      "frame": {
+        "x": 637,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "storm_cellar"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_swift_boots": {
+      "frame": {
+        "x": 662,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "swift_boots"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_symphony_of_chimes": {
+      "frame": {
+        "x": 687,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "symphony_of_chimes"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_thrifty_pockets": {
+      "frame": {
+        "x": 712,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "thrifty_pockets"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_twin_seeds": {
+      "frame": {
+        "x": 737,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "twin_seeds"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_card_world_tree_seed": {
+      "frame": {
+        "x": 762,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "card",
+        "world_tree_seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_currency_amber_16": {
+      "frame": {
+        "x": 787,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "currency",
+        "amber",
+        "16px"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_currency_amber_24": {
+      "frame": {
+        "x": 804,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "currency",
+        "amber",
+        "24px"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_currency_bloom_16": {
+      "frame": {
+        "x": 829,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 8,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "currency",
+        "bloom",
+        "16px"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_currency_bloom_24": {
+      "frame": {
+        "x": 846,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "currency",
+        "bloom",
+        "24px"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_device_barrow_bot": {
+      "frame": {
+        "x": 871,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "device",
+        "barrow_bot"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_device_bloom_beacon": {
+      "frame": {
+        "x": 896,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "device",
+        "bloom_beacon"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_device_compost_bin": {
+      "frame": {
+        "x": 921,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "device",
+        "compost_bin"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_device_drip_line": {
+      "frame": {
+        "x": 946,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "device",
+        "drip_line"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_device_harvest_gnome": {
+      "frame": {
+        "x": 971,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "device",
+        "harvest_gnome"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_device_scarecrow": {
+      "frame": {
+        "x": 996,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "device",
+        "scarecrow"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_device_seed_slinger": {
+      "frame": {
+        "x": 1,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "device",
+        "seed_slinger"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_device_sprinkler_totem": {
+      "frame": {
+        "x": 26,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "device",
+        "sprinkler_totem"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_chimebloom": {
+      "frame": {
+        "x": 51,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "chimebloom"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_crownrose": {
+      "frame": {
+        "x": 76,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "crownrose"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_dewdrop_radish": {
+      "frame": {
+        "x": 101,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "dewdrop_radish"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_emberchili": {
+      "frame": {
+        "x": 126,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "emberchili"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_frostfern": {
+      "frame": {
+        "x": 151,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "frostfern"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_glowcap": {
+      "frame": {
+        "x": 176,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "glowcap"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_honeyroot": {
+      "frame": {
+        "x": 201,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "honeyroot"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_moonmelon": {
+      "frame": {
+        "x": 226,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "moonmelon"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_prickleberry": {
+      "frame": {
+        "x": 251,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "prickleberry"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_puffbean": {
+      "frame": {
+        "x": 276,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "puffbean"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_sproutling": {
+      "frame": {
+        "x": 301,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "sproutling"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_seed_sunpetal": {
+      "frame": {
+        "x": 326,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "seed",
+        "sunpetal"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_status_automation": {
+      "frame": {
+        "x": 351,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "status",
+        "automation"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_status_hazard": {
+      "frame": {
+        "x": 376,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "status",
+        "hazard"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_status_rescue": {
+      "frame": {
+        "x": 401,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "status",
+        "rescue"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_status_rot": {
+      "frame": {
+        "x": 426,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "status",
+        "rot"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_status_targeting": {
+      "frame": {
+        "x": 451,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "status",
+        "targeting"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_status_thirst": {
+      "frame": {
+        "x": 476,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "status",
+        "thirst"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_status_vitality": {
+      "frame": {
+        "x": 501,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "status",
+        "vitality"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "icon_status_wilt": {
+      "frame": {
+        "x": 526,
+        "y": 26,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "icon",
+        "status",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "icons.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {}
+}

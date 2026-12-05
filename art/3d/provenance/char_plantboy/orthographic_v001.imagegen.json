@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "assetId": "char_plantboy",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/char_plantboy/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "orthographic_modeling_reference",
+  "prompt": "Use case: stylized-concept\nAsset type: orthographic modeling reference sheet for the engine-neutral GLB proof asset char_plantboy\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the current native sprite semantic reference, char_p1_idle_se_01.png; Image 4 is the approved identity concept, concept_v001.png.\nPrimary request: Produce one coherent multi-view model sheet for exactly the same original Plantboy character shown in Image 4, for Blender modeling. Final gameplay scale is 0.80 m wide \u00d7 1.35 m tall \u00d7 0.65 m deep.\nScene/backdrop: a single solid warm-light-gray background with a subtle, thin common ground/contact line only.\nSubject: the same childlike gardener with the same wide straw sprout-hat, same two green sprout leaves, same green outfit and petal-warm neckerchief, same tiny boots, same friendly dot eyes, and the same oversized rounded copper watering can held in the right hand.\nStyle/medium: clean original stylized low-poly 3D model sheet, not pixel art, not photorealism.\nComposition/framing: one orderly five-view sheet: front, back, left, right, and top orthographic views. Every view uses the identical neutral standing pose, expression, proportions, hat, leaf count, watering can, material boundaries, equal scale, and aligned ground contact line. No perspective or three-quarter view.\nLighting/mood: flat neutral studio lighting sufficient to show form; no directional cast shadows.\nColor palette: Plantboy leaf green, straw cream, soil brown, copper, petal-warm accent, soft skin, plum only as a restrained painted accent.\nMaterials/textures: matte straw and fabric, soft rough copper, simple painted eyes.\nText (verbatim): \"\"\nConstraints: Preserve Image 4 identity exactly. All five views must be full silhouette and match each other; no labels, captions, arrows, measurements, text, logo, watermark, platform, turntable, cast shadow, extra prop, extra character, background scenery, weapons, third-party characters, or copyrighted inputs.\nAvoid: perspective, inconsistent hand/can placement, pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism, redesign.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/character/char_p1_idle_se_01.png",
+      "role": "semantic_state_reference",
+      "sha256": "179dd9138b5188d4f9aa8d71229e054b6065c86a541ddabe03b019519d5fed96"
+    },
+    {
+      "path": "art/3d/concepts/char_plantboy/concept_v001.png",
+      "role": "identity_reference",
+      "sha256": "1cda0a2fec4cfe03d0d05482990a84ede6ba179715d2d280e2ca8e8af045ac76"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/char_plantboy/orthographic_v001.png",
+    "sha256": "ae1961917a0ef0767037b717f7ba4f79f38da89a53bba3a7fc4926f046461e09"
+  }
+}

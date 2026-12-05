@@ -1,0 +1,2799 @@
+{
+  "frames": {
+    "plant_dewdrop_radish_damaged": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_dewdrop_radish_empowered": {
+      "frame": {
+        "x": 34,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_dewdrop_radish_husk": {
+      "frame": {
+        "x": 67,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_dewdrop_radish_s1": {
+      "frame": {
+        "x": 100,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_dewdrop_radish_s2": {
+      "frame": {
+        "x": 133,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_dewdrop_radish_s3": {
+      "frame": {
+        "x": 166,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_dewdrop_radish_s4": {
+      "frame": {
+        "x": 199,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_dewdrop_radish_s4b": {
+      "frame": {
+        "x": 232,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_dewdrop_radish_seed": {
+      "frame": {
+        "x": 265,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_dewdrop_radish_wilt": {
+      "frame": {
+        "x": 298,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "dewdrop_radish",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_damaged": {
+      "frame": {
+        "x": 331,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_empowered": {
+      "frame": {
+        "x": 364,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_husk": {
+      "frame": {
+        "x": 397,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_s1": {
+      "frame": {
+        "x": 430,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_s2": {
+      "frame": {
+        "x": 463,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_s3": {
+      "frame": {
+        "x": 496,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_s4": {
+      "frame": {
+        "x": 529,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_s4b": {
+      "frame": {
+        "x": 562,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_seed": {
+      "frame": {
+        "x": 595,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_glowcap_wilt": {
+      "frame": {
+        "x": 628,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "glowcap",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_damaged": {
+      "frame": {
+        "x": 661,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_empowered": {
+      "frame": {
+        "x": 694,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_husk": {
+      "frame": {
+        "x": 727,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_s1": {
+      "frame": {
+        "x": 760,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_s2": {
+      "frame": {
+        "x": 793,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_s3": {
+      "frame": {
+        "x": 826,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_s4": {
+      "frame": {
+        "x": 859,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_s4b": {
+      "frame": {
+        "x": 892,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_seed": {
+      "frame": {
+        "x": 925,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_honeyroot_wilt": {
+      "frame": {
+        "x": 958,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "honeyroot",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_damaged": {
+      "frame": {
+        "x": 991,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_empowered": {
+      "frame": {
+        "x": 1,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_husk": {
+      "frame": {
+        "x": 34,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_s1": {
+      "frame": {
+        "x": 67,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_s2": {
+      "frame": {
+        "x": 100,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_s3": {
+      "frame": {
+        "x": 133,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_s4": {
+      "frame": {
+        "x": 166,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_s4b": {
+      "frame": {
+        "x": 199,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_seed": {
+      "frame": {
+        "x": 232,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_puffbean_wilt": {
+      "frame": {
+        "x": 265,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "puffbean",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_damaged": {
+      "frame": {
+        "x": 298,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_empowered": {
+      "frame": {
+        "x": 331,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_husk": {
+      "frame": {
+        "x": 364,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_s1": {
+      "frame": {
+        "x": 397,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_s2": {
+      "frame": {
+        "x": 430,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_s3": {
+      "frame": {
+        "x": 463,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_s4": {
+      "frame": {
+        "x": 496,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_s4b": {
+      "frame": {
+        "x": 529,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_seed": {
+      "frame": {
+        "x": 562,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sproutling_wilt": {
+      "frame": {
+        "x": 595,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sproutling",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_damaged": {
+      "frame": {
+        "x": 628,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "damaged"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_empowered": {
+      "frame": {
+        "x": 661,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "empowered"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_husk": {
+      "frame": {
+        "x": 694,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "husk"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_s1": {
+      "frame": {
+        "x": 727,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "s1"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_s2": {
+      "frame": {
+        "x": 760,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "s2"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_s3": {
+      "frame": {
+        "x": 793,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "s3"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_s4": {
+      "frame": {
+        "x": 826,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "s4"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_s4b": {
+      "frame": {
+        "x": 859,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "s4b"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_seed": {
+      "frame": {
+        "x": 892,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "plant_sunpetal_wilt": {
+      "frame": {
+        "x": 925,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1,
+        "anchor": "bottom-center"
+      },
+      "tags": [
+        "plant",
+        "sunpetal",
+        "wilt"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "plants_a.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {
+    "plant_sproutling_growth": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_sproutling_s1",
+        "plant_sproutling_s2",
+        "plant_sproutling_s3",
+        "plant_sproutling_s4",
+        "plant_sproutling_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_sproutling_condition": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_sproutling_s4",
+        "plant_sproutling_wilt",
+        "plant_sproutling_damaged",
+        "plant_sproutling_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_dewdrop_radish_growth": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_dewdrop_radish_s1",
+        "plant_dewdrop_radish_s2",
+        "plant_dewdrop_radish_s3",
+        "plant_dewdrop_radish_s4",
+        "plant_dewdrop_radish_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_dewdrop_radish_condition": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_dewdrop_radish_s4",
+        "plant_dewdrop_radish_wilt",
+        "plant_dewdrop_radish_damaged",
+        "plant_dewdrop_radish_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_sunpetal_growth": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_sunpetal_s1",
+        "plant_sunpetal_s2",
+        "plant_sunpetal_s3",
+        "plant_sunpetal_s4",
+        "plant_sunpetal_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_sunpetal_condition": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_sunpetal_s4",
+        "plant_sunpetal_wilt",
+        "plant_sunpetal_damaged",
+        "plant_sunpetal_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_puffbean_growth": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_puffbean_s1",
+        "plant_puffbean_s2",
+        "plant_puffbean_s3",
+        "plant_puffbean_s4",
+        "plant_puffbean_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_puffbean_condition": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_puffbean_s4",
+        "plant_puffbean_wilt",
+        "plant_puffbean_damaged",
+        "plant_puffbean_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_honeyroot_growth": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_honeyroot_s1",
+        "plant_honeyroot_s2",
+        "plant_honeyroot_s3",
+        "plant_honeyroot_s4",
+        "plant_honeyroot_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_honeyroot_condition": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_honeyroot_s4",
+        "plant_honeyroot_wilt",
+        "plant_honeyroot_damaged",
+        "plant_honeyroot_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_glowcap_growth": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_glowcap_s1",
+        "plant_glowcap_s2",
+        "plant_glowcap_s3",
+        "plant_glowcap_s4",
+        "plant_glowcap_s4b"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "plant_glowcap_condition": {
+      "atlas": "plants_a",
+      "frames": [
+        "plant_glowcap_s4",
+        "plant_glowcap_wilt",
+        "plant_glowcap_damaged",
+        "plant_glowcap_husk"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": false,
+      "collision": {
+        "type": "plant",
+        "w": 18,
+        "h": 12
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    }
+  }
+}

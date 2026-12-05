@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "source": "Plantboy task 1345 neutral 3D proof pack",
+  "importRule": "Copied byte-for-byte from art/3d/exports so Godot can import res:// assets without a symlink or a production renderer change.",
+  "coordinateContract": {
+    "unit": "meter",
+    "up": "+Y",
+    "forward": "+Z",
+    "handedness": "right"
+  },
+  "assets": [
+    {
+      "assetId": "char_plantboy",
+      "sourcePath": "art/3d/exports/char_plantboy/char_plantboy_lod0.glb",
+      "file": "char_plantboy_lod0.glb",
+      "sha256": "75acf3586b69df25e2be713e633235ce13840c6a834c4a87c2b37f41584f1d9b"
+    },
+    {
+      "assetId": "dev_well",
+      "sourcePath": "art/3d/exports/dev_well/dev_well_lod0.glb",
+      "file": "dev_well_lod0.glb",
+      "sha256": "f2c376305a2b9e61c8f93442a8fec8636195b613b8b86b620dcb98b64a851f7a"
+    },
+    {
+      "assetId": "plant_sproutling_husk",
+      "sourcePath": "art/3d/exports/plant_sproutling_husk/plant_sproutling_husk_lod0.glb",
+      "file": "plant_sproutling_husk_lod0.glb",
+      "sha256": "6aa1e70b5bd8f50dafe3a5e3e770dbbebde5a6f910464319961efd5394fb02e9"
+    },
+    {
+      "assetId": "plant_sproutling_s1",
+      "sourcePath": "art/3d/exports/plant_sproutling_s1/plant_sproutling_s1_lod0.glb",
+      "file": "plant_sproutling_s1_lod0.glb",
+      "sha256": "e9a4f6ab31461348b903c7204648389494c0f91930e8b29fea7103525fdb93e7"
+    },
+    {
+      "assetId": "plant_sproutling_s4",
+      "sourcePath": "art/3d/exports/plant_sproutling_s4/plant_sproutling_s4_lod0.glb",
+      "file": "plant_sproutling_s4_lod0.glb",
+      "sha256": "b20ff76ec0b53d1f505451365728e0c3daa2efff4d600869a43a8f251970cb22"
+    },
+    {
+      "assetId": "plant_sproutling_wilt",
+      "sourcePath": "art/3d/exports/plant_sproutling_wilt/plant_sproutling_wilt_lod0.glb",
+      "file": "plant_sproutling_wilt_lod0.glb",
+      "sha256": "c1a0ccc077759bebf22a56451583f4b59391de871c38a84f2104fb4d87104dbb"
+    },
+    {
+      "assetId": "tile_meadow_ground_1",
+      "sourcePath": "art/3d/exports/tile_meadow_ground_1/tile_meadow_ground_1_lod0.glb",
+      "file": "tile_meadow_ground_1_lod0.glb",
+      "sha256": "4643e958f172593110dab43684d642a710f685bb543604edbf31f6dcfaf1a7cf"
+    },
+    {
+      "assetId": "tile_uni_tilled_dry",
+      "sourcePath": "art/3d/exports/tile_uni_tilled_dry/tile_uni_tilled_dry_lod0.glb",
+      "file": "tile_uni_tilled_dry_lod0.glb",
+      "sha256": "7fa7046fe6ddc5121eceb74cd32297f25c8a4279c32d01852edea402e4b7fd33"
+    }
+  ]
+}

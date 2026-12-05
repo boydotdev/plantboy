@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "assetId": "char_plantboy",
+  "exportProfile": "plantboy_gltf_core_v1",
+  "validator": {
+    "package": "gltf-validator",
+    "version": "2.0.0-dev.3.10",
+    "report": {
+      "uri": "char_plantboy_lod0.glb",
+      "mimeType": "model/gltf-binary",
+      "validatorVersion": "2.0.0-dev.3.10",
+      "issues": {
+        "numErrors": 0,
+        "numWarnings": 0,
+        "numInfos": 1,
+        "numHints": 0,
+        "messages": [
+          {
+            "code": "UNUSED_OBJECT",
+            "message": "This object may be unused.",
+            "severity": 2,
+            "pointer": "/skins/0"
+          }
+        ],
+        "truncated": false
+      },
+      "info": {
+        "version": "2.0",
+        "generator": "Khronos glTF Blender I/O v5.2.39",
+        "resources": [
+          {
+            "pointer": "/buffers/0",
+            "mimeType": "application/gltf-buffer",
+            "storage": "glb",
+            "byteLength": 49872
+          }
+        ],
+        "animationCount": 3,
+        "materialCount": 2,
+        "hasMorphTargets": false,
+        "hasSkins": true,
+        "hasTextures": false,
+        "hasDefaultScene": true,
+        "drawCallCount": 13,
+        "totalVertexCount": 1032,
+        "totalTriangleCount": 496,
+        "maxUVs": 0,
+        "maxInfluences": 0,
+        "maxAttributes": 3
+      }
+    }
+  },
+  "contract": {
+    "pass": true,
+    "errors": [],
+    "dimensionsMeters": [
+      0.79,
+      1.32869,
+      0.66
+    ],
+    "bounds": {
+      "min": [
+        -0.33000001311302185,
+        1.4901161193847656e-8,
+        -0.33000000193715096
+      ],
+      "max": [
+        0.4599999166155437,
+        1.328690258024862,
+        0.33000002428889275
+      ],
+      "dimensions": [
+        0.7899999297285656,
+        1.3286902431237009,
+        0.6600000262260437
+      ]
+    },
+    "counts": {
+      "triangles": 496,
+      "materials": 2,
+      "textures": 0,
+      "joints": 4
+    },
+    "lodExempt": true,
+    "glbSha256": "75acf3586b69df25e2be713e633235ce13840c6a834c4a87c2b37f41584f1d9b"
+  }
+}

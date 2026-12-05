@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "0.1.0",
+  "assetId": "tile_meadow_ground_1",
+  "kind": "ground_tile",
+  "budgetClass": "ground_tile",
+  "source2dAssetIds": [
+    "tile_meadow_ground_1"
+  ],
+  "source2dAnimationIds": [],
+  "unit": "meter",
+  "axes": {
+    "up": "+Y",
+    "forward": "+Z",
+    "handedness": "right"
+  },
+  "dimensionsMeters": [
+    1,
+    0.12,
+    1
+  ],
+  "heightSteps": 0,
+  "pivot": {
+    "kind": "tile_top_center",
+    "translation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "footprint": {
+    "anchorTile": [
+      0,
+      0
+    ],
+    "tiles": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "collision": {
+    "authority": "presentation_only",
+    "shape": "box",
+    "center": [
+      0,
+      -0.06,
+      0
+    ],
+    "size": [
+      1,
+      0.12,
+      1
+    ]
+  },
+  "materials": [
+    {
+      "role": "ground",
+      "name": "MAT_tile_meadow_ground_1_ground"
+    }
+  ],
+  "textures": [],
+  "rig": null,
+  "clips": [],
+  "sockets": [],
+  "lodExempt": true,
+  "lods": [
+    {
+      "level": 0,
+      "file": "art/3d/exports/tile_meadow_ground_1/tile_meadow_ground_1_lod0.glb",
+      "screenHeightCssPx": {
+        "minimum": 0
+      },
+      "appliesAt": [
+        "at_least_96",
+        "40_to_95",
+        "below_40"
+      ],
+      "triangleCount": 12
+    }
+  ],
+  "provenance": "art/3d/provenance/tile_meadow_ground_1/orthographic_v001.imagegen.json",
+  "rights": {
+    "status": "project_original",
+    "approved": true,
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "sha256": {
+    "styleReference": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4",
+    "keyArtReference": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520",
+    "semanticStateReference": "239c5a820e17785dbbdbff7d7f5ed1e40c534d986c938b28d97b4d4a19f60c54",
+    "concept": "1882ec2e9b54f9410dce538318e67251516411abca4992b967547c08fd89313b",
+    "orthographic": "f762573787d174f2930044184fdd9b5532bed6eda16cb5b9a27f2b329c596773",
+    "sourceBlend": "aead9585e3ecaf5ff2a37c7ed640c90256116683ef9325470a09acb2cdcc5e04",
+    "lod0Glb": "4643e958f172593110dab43684d642a710f685bb543604edbf31f6dcfaf1a7cf",
+    "validationReport": "bc181d27d5a4193ff337ca599f6e537f3c357f3cd11fa235cec1701603fba56c",
+    "roundTripReport": "4f758ead82505452c7da964a6c7f1aa2a9bcd4c3bd9a781543253b66fbf3d43a"
+  },
+  "measured": {
+    "triangles": 12,
+    "materials": 1,
+    "textures": 0,
+    "joints": 0
+  },
+  "roundTripReport": "art/3d/exports/tile_meadow_ground_1/tile_meadow_ground_1.roundtrip.json"
+}

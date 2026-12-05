@@ -1,0 +1,10 @@
+asset_id=char_plantboy
+blender=5.2.0 LTS
+export_profile=plantboy_gltf_core_v1
+format=glTF 2.0 Binary (.glb)
+axes=+Y up, +Z forward, right-handed
+compression=none
+lod_exempt=true
+dimensions_meters=[0.79, 1.32869, 0.66]
+source=art/3d/source/char_plantboy/char_plantboy.blend
+output=art/3d/exports/char_plantboy/char_plantboy_lod0.glb

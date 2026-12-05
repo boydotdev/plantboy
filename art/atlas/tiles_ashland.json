@@ -1,0 +1,427 @@
+{
+  "frames": {
+    "tile_ashland_decor_charcoal_stump": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "decor",
+        "charcoal_stump"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_ashland_decor_ember_grass": {
+      "frame": {
+        "x": 34,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "decor",
+        "ember_grass"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_ashland_decor_ember_shard": {
+      "frame": {
+        "x": 67,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "decor",
+        "ember_shard"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_ashland_decor_obsidian": {
+      "frame": {
+        "x": 100,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "decor",
+        "obsidian"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_ashland_ground_1": {
+      "frame": {
+        "x": 133,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_ashland_ground_2": {
+      "frame": {
+        "x": 166,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_ashland_ground_3": {
+      "frame": {
+        "x": 199,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_ashland_ground_4": {
+      "frame": {
+        "x": 232,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_ashland_node_ember_vent_f1": {
+      "frame": {
+        "x": 265,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "resource-node",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "resource-node",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_ashland_node_ember_vent_f2": {
+      "frame": {
+        "x": 298,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "resource-node",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "ashland",
+        "resource-node",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "tiles_ashland.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {
+    "tile_ashland_node_ember_vent": {
+      "atlas": "tiles_ashland",
+      "frames": [
+        "tile_ashland_node_ember_vent_f1",
+        "tile_ashland_node_ember_vent_f2"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "resource-node",
+        "walkable": true
+      },
+      "footprint": null
+    }
+  }
+}

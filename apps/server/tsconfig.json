@@ -1,0 +1,19 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "rootDir": "src",
+    "outDir": "dist",
+    "tsBuildInfoFile": "dist/.tsbuildinfo",
+    "lib": ["ES2024"],
+    "types": ["node"]
+  },
+  "references": [
+    { "path": "../../packages/contracts" },
+    { "path": "../../packages/content" },
+    { "path": "../../packages/sim" },
+    { "path": "../../packages/protocol" },
+    { "path": "../../packages/persistence" }
+  ],
+  "include": ["src/**/*.ts"]
+}

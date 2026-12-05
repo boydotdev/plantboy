@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "assetId": "plant_sproutling_husk",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/plant_sproutling_husk/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "orthographic_modeling_reference",
+  "prompt": "Use case: stylized-concept\nAsset type: orthographic modeling reference sheet for the engine-neutral GLB proof asset plant_sproutling_husk\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the current native sprite semantic reference, plant_sproutling_husk.png; Image 4 is the approved identity concept, concept_v001.png.\nPrimary request: Produce one coherent five-view model sheet for exactly the same original faceless Sproutling husk in Image 4 for Blender modeling, at 0.68 m wide \u00d7 0.72 m tall \u00d7 0.68 m deep.\nScene/backdrop: one solid warm-light-gray background with a thin common ground/contact line only.\nSubject: same low compact collapsed husk, same exactly two dry curled crown leaves, same cracked gray-plum and soil-brown surface, same soil-contact base, and absolutely no eyes, mouth, face, or face suggestion in any view.\nStyle/medium: clean original stylized low-poly 3D model sheet, not pixel art or photorealism.\nComposition/framing: front, back, left, right, and top orthographic views only; same still husk pose, equal scale, same proportions, leaf count, material boundaries, and aligned contact lines in every view.\nLighting/mood: flat neutral studio lighting without cast shadows.\nColor palette: Frost/Stone gray, rot/shade plum, dull soil brown, trace drained leaf green.\nMaterials/textures: dry matte fibrous husk and soft rough soil.\nText (verbatim): \"\"\nConstraints: Preserve Image 4 identity exactly. Full silhouette each view; no labels, captions, arrows, measurements, text, logo, watermark, platform, turntable, extra props, extra characters, scenery, eyes, mouth, face, third-party characters, or copyrighted inputs.\nAvoid: perspective, healthy living plant, flower/fruit, gore, pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/plants/plant_sproutling_husk.png",
+      "role": "semantic_state_reference",
+      "sha256": "379494a77eec6f040fa44a45e3a22093555f80eed566a2ded0a58a303bc706db"
+    },
+    {
+      "path": "art/3d/concepts/plant_sproutling_husk/concept_v001.png",
+      "role": "identity_reference",
+      "sha256": "9c4a072d133b1b273d4f7944d08ad3cbc4506c190a077c4ce3462a75c81f5ab1"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/plant_sproutling_husk/orthographic_v001.png",
+    "sha256": "0ccd176292b737a9d6032f1a52fad8a483ba6e7110b7d170e92d066b86234f33"
+  }
+}

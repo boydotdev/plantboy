@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "assetId": "plant_sproutling_s4",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/plant_sproutling_s4/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "orthographic_modeling_reference",
+  "prompt": "Use case: stylized-concept\nAsset type: orthographic modeling reference sheet for the engine-neutral GLB proof asset plant_sproutling_s4\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the current native sprite semantic reference, plant_sproutling_s4.png; Image 4 is the approved identity concept, concept_v001.png.\nPrimary request: Produce one coherent five-view model sheet for exactly the same original mature Sproutling in Image 4 for Blender modeling, at 0.78 m wide \u00d7 0.88 m tall \u00d7 0.78 m deep.\nScene/backdrop: one solid warm-light-gray background with a thin common ground/contact line only.\nSubject: same round mature leaf-green body, same exactly two broad crown leaves, same friendly face, same crown junction for a sparkle socket, same compact soil-contact base.\nStyle/medium: clean original stylized low-poly 3D model sheet, not pixel art or photorealism.\nComposition/framing: front, back, left, right, and top orthographic views only; same neutral upright pose, equal scale, same proportions, same leaf count, same face/material boundaries, and aligned contact lines in every view.\nLighting/mood: flat neutral studio lighting without cast shadows.\nColor palette: Plantboy leaf greens, soft cream accents, soil browns, only a tiny cyan crown cue.\nMaterials/textures: matte leaf surface and soft rough soil.\nText (verbatim): \"\"\nConstraints: Preserve Image 4 identity exactly. Full silhouette each view; no labels, captions, arrows, measurements, text, logo, watermark, platform, turntable, extra props, extra characters, scenery, third-party characters, or copyrighted inputs.\nAvoid: perspective, flower/fruit/arms additions, wilt or husk posture, pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/plants/plant_sproutling_s4.png",
+      "role": "semantic_state_reference",
+      "sha256": "3888255a08d15f173676acb067102ac5dfa720d0563d65e02df3156c24874df5"
+    },
+    {
+      "path": "art/3d/concepts/plant_sproutling_s4/concept_v001.png",
+      "role": "identity_reference",
+      "sha256": "7ef9e472f823fffeaece3350a5979a704ff259592e02732d95196d13d87beac6"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/plant_sproutling_s4/orthographic_v001.png",
+    "sha256": "8a0a49459dba22d34aa2f29e49f775f58e622ae6c588fc7ad21247d8549d129c"
+  }
+}

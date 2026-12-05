@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "assetId": "dev_well",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/dev_well/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "orthographic_modeling_reference",
+  "prompt": "Use case: stylized-concept\nAsset type: orthographic modeling reference sheet for the engine-neutral GLB proof asset dev_well\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the current native sprite semantic reference, dev_well_f1.png; Image 4 is the approved identity concept, concept_v001.png.\nPrimary request: Produce one coherent five-view model sheet for exactly the same original Plantboy garden Well in Image 4 for Blender modeling, with a 1.00 m \u00d7 1.00 m footprint and 1.35 m height.\nScene/backdrop: one solid warm-light-gray background with a thin common ground/contact line only.\nSubject: same compact round gray-stone basin, same wooden roof frame and low shingle roof, same horizontal spindle/crank, same rope and bucket, same shallow water surface. The root/anchor is the center of the authoritative tile, not the geometric roof center.\nStyle/medium: clean original stylized low-poly 3D model sheet, not pixel art or photorealism.\nComposition/framing: front, back, left, right, and top orthographic views only; same proportions, material boundaries, roof, basin, crank, rope, bucket and water in every view; equal scale and aligned contact lines.\nLighting/mood: flat neutral studio lighting without cast shadows.\nColor palette: Frost/Stone gray, soil/bark brown, cream wood highlight, water blue/cyan, optional copper accent.\nMaterials/textures: matte stone and wood, soft rope, calm water.\nText (verbatim): \"\"\nConstraints: Preserve Image 4 identity exactly. Full silhouette each view; no labels, captions, arrows, measurements, text, logo, watermark, platform, characters, added garden props, scenery, magical portal, third-party characters, or copyrighted inputs.\nAvoid: perspective, modern pump, hard industrial machinery, pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/universal/dev_well_f1.png",
+      "role": "semantic_state_reference",
+      "sha256": "2dbf776bf76b6c2e70c803a7cdf3c1b3d35aea294d59eb3f1d555ba10951d09f"
+    },
+    {
+      "path": "art/3d/concepts/dev_well/concept_v001.png",
+      "role": "identity_reference",
+      "sha256": "e6d11356ddf6188613a4fe85d31cbc5a929f8309cd1432928043f4da3b41847e"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/dev_well/orthographic_v001.png",
+    "sha256": "9290aed6a3fc6576365e5d827c02b6e64e5b3f989b467c67b807e66a797692b8"
+  }
+}

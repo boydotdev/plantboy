@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "assetId": "plant_sproutling_husk",
+  "tool": {
+    "blender": "5.2.0 LTS",
+    "mode": "factory-startup disposable import"
+  },
+  "sourceGlbSha256": "6aa1e70b5bd8f50dafe3a5e3e770dbbebde5a6f910464319961efd5394fb02e9",
+  "checks": {
+    "importCompleted": true,
+    "embeddedResourcesOnly": true,
+    "root": "ROOT_plant_sproutling_husk",
+    "dimensionsMeters": [
+      0.7,
+      0.72557,
+      0.7
+    ],
+    "materials": [
+      "MAT_plant_sproutling_husk_body"
+    ],
+    "joints": [],
+    "clips": [],
+    "counts": {
+      "triangles": 220,
+      "materials": 1,
+      "joints": 0,
+      "textures": 0
+    }
+  },
+  "pass": true,
+  "errors": []
+}

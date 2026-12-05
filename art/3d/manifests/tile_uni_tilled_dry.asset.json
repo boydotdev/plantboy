@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "0.1.0",
+  "assetId": "tile_uni_tilled_dry",
+  "kind": "ground_tile",
+  "budgetClass": "ground_tile",
+  "source2dAssetIds": [
+    "tile_uni_tilled_dry"
+  ],
+  "source2dAnimationIds": [],
+  "unit": "meter",
+  "axes": {
+    "up": "+Y",
+    "forward": "+Z",
+    "handedness": "right"
+  },
+  "dimensionsMeters": [
+    1,
+    0.1,
+    1
+  ],
+  "heightSteps": 0,
+  "pivot": {
+    "kind": "tile_top_center",
+    "translation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "footprint": {
+    "anchorTile": [
+      0,
+      0
+    ],
+    "tiles": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "collision": {
+    "authority": "presentation_only",
+    "shape": "box",
+    "center": [
+      0,
+      -0.05,
+      0
+    ],
+    "size": [
+      1,
+      0.1,
+      1
+    ]
+  },
+  "materials": [
+    {
+      "role": "ground",
+      "name": "MAT_tile_uni_tilled_dry_ground"
+    }
+  ],
+  "textures": [],
+  "rig": null,
+  "clips": [],
+  "sockets": [],
+  "lodExempt": true,
+  "lods": [
+    {
+      "level": 0,
+      "file": "art/3d/exports/tile_uni_tilled_dry/tile_uni_tilled_dry_lod0.glb",
+      "screenHeightCssPx": {
+        "minimum": 0
+      },
+      "appliesAt": [
+        "at_least_96",
+        "40_to_95",
+        "below_40"
+      ],
+      "triangleCount": 48
+    }
+  ],
+  "provenance": "art/3d/provenance/tile_uni_tilled_dry/orthographic_v001.imagegen.json",
+  "rights": {
+    "status": "project_original",
+    "approved": true,
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "sha256": {
+    "styleReference": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4",
+    "keyArtReference": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520",
+    "semanticStateReference": "992c33f3f98afa1a64184902d970f5d88c7ad28b357137a93a06247a9216fbf5",
+    "concept": "e2077b03d848160d536e53ec766199f67815be1ed7361acf49962cdd4cf0ff51",
+    "orthographic": "a57719a6d9f34fc8cae04e3cdb6ca03bee19b6e4e1f30a63536838d1178c8893",
+    "sourceBlend": "20595418d2a1239c5f93be8ea8d19d305e29d75f5340dab10dbcc88a4b83a030",
+    "lod0Glb": "7fa7046fe6ddc5121eceb74cd32297f25c8a4279c32d01852edea402e4b7fd33",
+    "validationReport": "e2dbaf753ec03370cabf2884a09dff6fdff7202d5a662e2df136c7952b807bb5",
+    "roundTripReport": "83a0d70adf891d9ebad641dadef062e18cbea5fe0f8eb5d224c3b38ee2a4ebb6"
+  },
+  "measured": {
+    "triangles": 48,
+    "materials": 1,
+    "textures": 0,
+    "joints": 0
+  },
+  "roundTripReport": "art/3d/exports/tile_uni_tilled_dry/tile_uni_tilled_dry.roundtrip.json"
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "assetId": "tile_uni_tilled_dry",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/tile_uni_tilled_dry/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "orthographic_modeling_reference",
+  "prompt": "Use case: stylized-concept\nAsset type: orthographic modeling reference sheet for the engine-neutral GLB proof asset tile_uni_tilled_dry\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the current native sprite semantic reference, tile_uni_tilled_dry.png; Image 4 is the approved identity concept, concept_v001.png.\nPrimary request: Produce one coherent five-view model sheet for exactly the same one-meter dry tilled plot in Image 4 for Blender modeling: 1.00 m \u00d7 1.00 m in X/Z, 0.10 m thick, playable top at Y=0.\nScene/backdrop: one solid warm-light-gray background only.\nSubject: same square low-profile dry soil module, same shallow rounded soil edge, same broad evenly spaced soft furrows and sparse direction-neutral soil clumps, no plants or water.\nStyle/medium: clean original stylized low-poly 3D model sheet, not pixel art or photorealism.\nComposition/framing: top, front, back, left, and right orthographic views only. Equal scale, straight square edges, no perspective, matching 1 m X/Z footprint in all views.\nLighting/mood: flat neutral studio lighting with no cast shadows.\nColor palette: Plantboy soil/bark brown with cream dry-earth highlight and restrained plum crease.\nMaterials/textures: matte loose soil, no baked lighting.\nText (verbatim): \"\"\nConstraints: Preserve Image 4 identity exactly; no labels, captions, arrows, measurements, text, logo, watermark, platform, extra tile, plants, water, props, characters, scenery, third-party characters, or copyrighted inputs. Furrows remain clean and modular.\nAvoid: diamond-only sprite treatment, perspective, pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/universal/tile_uni_tilled_dry.png",
+      "role": "semantic_state_reference",
+      "sha256": "992c33f3f98afa1a64184902d970f5d88c7ad28b357137a93a06247a9216fbf5"
+    },
+    {
+      "path": "art/3d/concepts/tile_uni_tilled_dry/concept_v001.png",
+      "role": "identity_reference",
+      "sha256": "e2077b03d848160d536e53ec766199f67815be1ed7361acf49962cdd4cf0ff51"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/tile_uni_tilled_dry/orthographic_v001.png",
+    "sha256": "a57719a6d9f34fc8cae04e3cdb6ca03bee19b6e4e1f30a63536838d1178c8893"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/contracts" },
+    { "path": "./packages/content" },
+    { "path": "./packages/sim" },
+    { "path": "./packages/protocol" },
+    { "path": "./packages/persistence" },
+    { "path": "./packages/renderer" },
+    { "path": "./packages/engine-client" },
+    { "path": "./packages/ui" },
+    { "path": "./packages/audio" },
+    { "path": "./apps/web" },
+    { "path": "./apps/server" }
+  ]
+}

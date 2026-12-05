@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "assetId": "dev_well",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/dev_well/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "approved_stylized_concept",
+  "prompt": "Use case: stylized-concept\nAsset type: editable Blender modeling concept for the engine-neutral GLB proof asset dev_well\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the semantic-state reference, dev_well_f1.png.\nPrimary request: Create an original clean stylized 3D maquette concept for the Plantboy garden Well, a readable single-tile structure with a 1.00 m \u00d7 1.00 m footprint and approximately 1.35 m total height.\nScene/backdrop: uncluttered matte warm-light-gray studio background with a thin visible contact line; no garden environment.\nSubject: a compact friendly round gray-stone well on a square tile footprint, a thick wooden roof frame with a slightly curved shingle roof, a central wooden spindle/crank, a small rope and simple bucket, and a shallow blue water surface visible in the well. It should read as a handcrafted garden contraption, not an industrial machine.\nStyle/medium: original handcrafted storybook low-poly 3D game maquette; chunky rounded toy-like stone, wood, and copper/rope details, not pixel art.\nComposition/framing: full structure in a clear front three-quarter concept view; whole silhouette and ground contact visible.\nLighting/mood: gentle top-left/NW studio light, cozy and useful, no hiding shadow.\nColor palette: Frost/Stone gray, soil/bark brown, cream wood highlights, water blue/cyan, optional tiny copper fastening accents, restrained plum detail.\nMaterials/textures: matte stacked stone, soft rough wood, simple rope, calm water; no baked cast shadow, no gloss-heavy plastic.\nText (verbatim): \"\"\nConstraints: Preserve the supplied Well identity and keep its roof, round stone basin, spindle, rope, bucket, and water readable; no character, no extra props, no plants beyond a tiny optional moss seam, no scenery, text, logo, watermark, platform, weapon, third-party character, or copyrighted input.\nAvoid: modern pump, hard industrial machinery, photorealism, pixel-art rendering, voxel cubes, pixel stair-step outlines, giant structure, magical portal.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/universal/dev_well_f1.png",
+      "role": "semantic_state_reference",
+      "sha256": "2dbf776bf76b6c2e70c803a7cdf3c1b3d35aea294d59eb3f1d555ba10951d09f"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/dev_well/concept_v001.png",
+    "sha256": "e6d11356ddf6188613a4fe85d31cbc5a929f8309cd1432928043f4da3b41847e"
+  }
+}

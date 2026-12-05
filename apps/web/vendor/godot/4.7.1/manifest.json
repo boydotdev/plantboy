@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 2,
+  "engine": "Godot",
+  "engineVersion": "4.7.1-stable",
+  "renderer": "gl_compatibility",
+  "webgl": 2,
+  "threads": false,
+  "bridgeVersion": "plantboy-godot-bridge-v2",
+  "sourceCommit": "bd28ae47c2f21ea7fa8458e6681f56210950a25a",
+  "artifactRevision": "ea787142ed51e9c7",
+  "basePath": "/engine/godot/4.7.1/ea787142ed51e9c7",
+  "loader": "plantboy.js",
+  "executable": "plantboy",
+  "mainPack": "plantboy.pck",
+  "audioDriver": "Dummy",
+  "engineConfig": {
+    "args": [
+      "--audio-driver",
+      "Dummy"
+    ],
+    "canvasResizePolicy": 2,
+    "emscriptenPoolSize": 8,
+    "ensureCrossOriginIsolationHeaders": false,
+    "executable": "plantboy",
+    "experimentalVK": false,
+    "fileSizes": {
+      "plantboy.pck": 237388,
+      "plantboy.wasm": 39513091
+    },
+    "focusCanvas": false,
+    "gdextensionLibs": [],
+    "godotPoolSize": 4
+  },
+  "toolchain": {
+    "editorSha512": "a5c6443e193829de9a3237b57ef5e01c23839888900e241543da0dd4bac1050125e19469f0cca9a9958ac346070d98cab8e5d6aee16b181c6d06cda86bd07224",
+    "exportTemplatesSha512": "afcc83d8d3d298038f19c58744a0d660fa75dd4baa33cb55d1011bb2565a2a8c2381728924564cb909e37c205a23f21b521b23bd057993afd43ae4da0b2f9d47"
+  },
+  "compression": {
+    "gzip": "Node zlib level 9, mtime 0, one stream per file",
+    "brotli": "Node zlib Brotli generic mode, quality 11, one stream per file",
+    "caveat": "Deterministic compressor accounting and committed sidecar bytes; not an HTTP transfer or startup timing capture."
+  },
+  "allowance": {
+    "source": "ENGINE_MIGRATION_SCOPE.md",
+    "incrementalFirstPlayableBytes": 768000,
+    "accountedBrotliBytes": 7267916,
+    "minimumGapBytes": 6499916,
+    "scope": "Godot startup artifacts only; the route adapter chunk, manifest response, and HTTP metadata make the complete candidate increment larger."
+  },
+  "totals": {
+    "artifact": {
+      "files": 4,
+      "rawBytes": 40031426,
+      "gzipBytes": 10352486,
+      "brotliBytes": 7268427
+    },
+    "firstPlayable": {
+      "files": 3,
+      "rawBytes": 40030294,
+      "gzipBytes": 10351792,
+      "brotliBytes": 7267916
+    },
+    "omittedExport": {
+      "files": 4,
+      "rawBytes": 37047,
+      "gzipBytes": 24951,
+      "brotliBytes": 23713
+    }
+  },
+  "files": [
+    {
+      "file": "godot-license.txt",
+      "raw": {
+        "bytes": 1132,
+        "sha256": "52342e25fe10addffbb848656a358323b9a9a9f4338703db0b2060f7c44413f4"
+      },
+      "gzip": {
+        "file": "godot-license.txt.gz",
+        "bytes": 694,
+        "sha256": "8f7418b87939382089f0f6b7ce03922f3817c241ff45584be953585b0aaf1140"
+      },
+      "brotli": {
+        "file": "godot-license.txt.br",
+        "bytes": 511,
+        "sha256": "baca63d95c12cd765c57311c940ebe0a19718c40bf5a51250b21c272868539f2"
+      },
+      "contentType": "text/plain; charset=utf-8",
+      "firstPlayable": false,
+      "role": "license"
+    },
+    {
+      "file": "plantboy.js",
+      "raw": {
+        "bytes": 279815,
+        "sha256": "68586d6daafc93c6e697b3fb258976874aa7459b8931165ebb1dc3c9614cc42c"
+      },
+      "gzip": {
+        "file": "plantboy.js.gz",
+        "bytes": 68916,
+        "sha256": "32bd14950b020ea27774902aaeb1ca5d0f07deb5bca52597564f6fda30b380bc"
+      },
+      "brotli": {
+        "file": "plantboy.js.br",
+        "bytes": 59857,
+        "sha256": "8be75e4dcbd7ef48fdc486d7671e8c04f9bbc5d7e490842fa4a35018b2785576"
+      },
+      "contentType": "text/javascript; charset=utf-8",
+      "firstPlayable": true,
+      "role": "loader"
+    },
+    {
+      "file": "plantboy.pck",
+      "raw": {
+        "bytes": 237388,
+        "sha256": "e991195beb74d3aef16720cfe8d3eea8fae64f4dc1de5b401aef3ae63fce705e"
+      },
+      "gzip": {
+        "file": "plantboy.pck.gz",
+        "bytes": 129044,
+        "sha256": "bc3696e60662299ddc9f6bcf47cf8ac5991a07ef8b2e7281d45170a44a04c439"
+      },
+      "brotli": {
+        "file": "plantboy.pck.br",
+        "bytes": 113431,
+        "sha256": "bd8c6597cbb80cde9cfb867dcb888251ed3a7e67a3f50f0e8390da1a82a52944"
+      },
+      "contentType": "application/octet-stream",
+      "firstPlayable": true,
+      "role": "main-pack"
+    },
+    {
+      "file": "plantboy.wasm",
+      "raw": {
+        "bytes": 39513091,
+        "sha256": "35116f68540ac41acf7d71ea457added91b5e960a9cca3e2acc72918eaf01277"
+      },
+      "gzip": {
+        "file": "plantboy.wasm.gz",
+        "bytes": 10153832,
+        "sha256": "736b1a329ba475850351289065a3d9d4b5fac8d263c8d105b31b812770bc0184"
+      },
+      "brotli": {
+        "file": "plantboy.wasm.br",
+        "bytes": 7094628,
+        "sha256": "f7dd48dab45a89c0e2e11409dc86b2133e4d0e922ca464eba60d57319cc0948d"
+      },
+      "contentType": "application/wasm",
+      "firstPlayable": true,
+      "role": "engine"
+    }
+  ],
+  "omittedExportFiles": [
+    {
+      "file": "plantboy.audio.position.worklet.js",
+      "raw": {
+        "bytes": 2973,
+        "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+      },
+      "gzip": {
+        "file": "plantboy.audio.position.worklet.js.gz",
+        "bytes": 1168,
+        "sha256": "31e8e6315390887e00c8b43ee2a97f9abfb6511d49ecd76e2c4ce60e798692ef"
+      },
+      "brotli": {
+        "file": "plantboy.audio.position.worklet.js.br",
+        "bytes": 895,
+        "sha256": "363a0760644278855efc6f6550f7bfe31810348e8205ba3f54ca8bbb05d5cc48"
+      },
+      "reason": "TypeScript owns audio; the renderer starts with Godot's supported Dummy audio driver."
+    },
+    {
+      "file": "plantboy.audio.worklet.js",
+      "raw": {
+        "bytes": 7298,
+        "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+      },
+      "gzip": {
+        "file": "plantboy.audio.worklet.js.gz",
+        "bytes": 2195,
+        "sha256": "df739e2d404cf13597fa8ce70b6505c7f7af967a56ed0feeb439bf13af0355b6"
+      },
+      "brotli": {
+        "file": "plantboy.audio.worklet.js.br",
+        "bytes": 1820,
+        "sha256": "4fc7218d8c55526df425a18ef0d6c6a9818ca087d197a454fb11f343ddebda43"
+      },
+      "reason": "TypeScript owns audio; the renderer starts with Godot's supported Dummy audio driver."
+    },
+    {
+      "file": "plantboy.html",
+      "raw": {
+        "bytes": 5333,
+        "sha256": "0bcd2e090b5d8fba533bd6e6776059fa0f5ef7946ce5b2d0d4a8808d8307a510"
+      },
+      "gzip": {
+        "file": "plantboy.html.gz",
+        "bytes": 2129,
+        "sha256": "4d353f259ddc36e00980817181a865d726b34bfb5846448bfec24bc1b23796b2"
+      },
+      "brotli": {
+        "file": "plantboy.html.br",
+        "bytes": 1632,
+        "sha256": "731e1af1bec355e8ea8d035dcbcb976c35759e0e5d223799f0ce7acf2da1163a"
+      },
+      "reason": "The production React shell owns the page and extracts only the generated engine configuration."
+    },
+    {
+      "file": "plantboy.png",
+      "raw": {
+        "bytes": 21443,
+        "sha256": "3cb4495c0b98dfbe4b663cbf2b6836473572339beb66d902367893162a70be0e"
+      },
+      "gzip": {
+        "file": "plantboy.png.gz",
+        "bytes": 19459,
+        "sha256": "7f7bc58ae5f8326df246cba6f2b940e8be7f5e83d65f35c16eee9ce3bbfd9644"
+      },
+      "brotli": {
+        "file": "plantboy.png.br",
+        "bytes": 19366,
+        "sha256": "2208d08247d8c104800cd17f63194edd1b173feb49eae158ddb85df24f449064"
+      },
+      "reason": "The production React shell owns loading and brand presentation; the standalone boot splash is unused."
+    }
+  ]
+}

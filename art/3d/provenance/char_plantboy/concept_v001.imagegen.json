@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "assetId": "char_plantboy",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/char_plantboy/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "approved_stylized_concept",
+  "prompt": "Use case: stylized-concept\nAsset type: editable Blender modeling concept for the engine-neutral GLB proof asset char_plantboy\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the semantic-state reference, char_p1_idle_se_01.png.\nPrimary request: Create an original clean stylized 3D maquette concept for Plantboy, the friendly player gardener, at a final gameplay scale of approximately 0.80 m wide \u00d7 1.35 m tall \u00d7 0.65 m deep.\nScene/backdrop: uncluttered matte warm-light-gray studio background with a barely visible contact line; no environment.\nSubject: a tiny childlike gardener with a big round head, tiny boots, green outfit, a wide straw hat with one sprout leaf emerging from the crown, and one oversized rounded copper watering can held in the right hand. The hat-plus-leaf-plus-can silhouette must remain unmistakable.\nStyle/medium: original handcrafted storybook low-poly 3D game maquette; chunky rounded toy-like forms, smooth faceted geometry, not pixel art.\nComposition/framing: full body, neutral relaxed idle pose, standing squarely so all proportions and the complete silhouette are readable; three-quarter front is allowed only for this concept.\nLighting/mood: soft directional studio light from upper left/NW, cheerful and warm; no dramatic shadows.\nColor palette: Plantboy leaf greens, soft cream/straw, soil brown, copper, petal-warm outfit accent, plum silhouette accents only as painted detail.\nMaterials/textures: matte cloth and straw, softly rough copper, simple painted eyes, gentle wood/soil warmth.\nText (verbatim): \"\"\nConstraints: Preserve the supplied Plantboy identity; friendly face; watering can stays in the same modeled hand; no redesign of approved identity; no text, logo, watermark, extra props, extra characters, background scenery, weapons, third-party characters, or copyrighted inputs. Keep the contact point visible and do not hide it with a cast shadow.\nAvoid: pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism, hard industrial design, platform, turntable, labels.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/character/char_p1_idle_se_01.png",
+      "role": "semantic_state_reference",
+      "sha256": "179dd9138b5188d4f9aa8d71229e054b6065c86a541ddabe03b019519d5fed96"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/char_plantboy/concept_v001.png",
+    "sha256": "1cda0a2fec4cfe03d0d05482990a84ede6ba179715d2d280e2ca8e8af045ac76"
+  }
+}

@@ -1,0 +1,1819 @@
+{
+  "frames": {
+    "dev_barrow_bot_roll_ne_empty_01": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "empty"
+      ],
+      "direction": "ne",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_ne_empty_02": {
+      "frame": {
+        "x": 26,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "empty"
+      ],
+      "direction": "ne",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_ne_empty_03": {
+      "frame": {
+        "x": 51,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "empty"
+      ],
+      "direction": "ne",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_ne_empty_04": {
+      "frame": {
+        "x": 76,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "empty"
+      ],
+      "direction": "ne",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_ne_loaded_01": {
+      "frame": {
+        "x": 101,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "loaded"
+      ],
+      "direction": "ne",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_ne_loaded_02": {
+      "frame": {
+        "x": 126,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "loaded"
+      ],
+      "direction": "ne",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_ne_loaded_03": {
+      "frame": {
+        "x": 151,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "loaded"
+      ],
+      "direction": "ne",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_ne_loaded_04": {
+      "frame": {
+        "x": 176,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "loaded"
+      ],
+      "direction": "ne",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_se_empty_01": {
+      "frame": {
+        "x": 201,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "empty"
+      ],
+      "direction": "se",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_se_empty_02": {
+      "frame": {
+        "x": 226,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "empty"
+      ],
+      "direction": "se",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_se_empty_03": {
+      "frame": {
+        "x": 251,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "empty"
+      ],
+      "direction": "se",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_se_empty_04": {
+      "frame": {
+        "x": 276,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "empty"
+      ],
+      "direction": "se",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_se_loaded_01": {
+      "frame": {
+        "x": 301,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "loaded"
+      ],
+      "direction": "se",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_se_loaded_02": {
+      "frame": {
+        "x": 326,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "loaded"
+      ],
+      "direction": "se",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_se_loaded_03": {
+      "frame": {
+        "x": 351,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "loaded"
+      ],
+      "direction": "se",
+      "timingMs": 100
+    },
+    "dev_barrow_bot_roll_se_loaded_04": {
+      "frame": {
+        "x": 376,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "barrow-bot",
+        "roll",
+        "loaded"
+      ],
+      "direction": "se",
+      "timingMs": 100
+    },
+    "dev_bloom_beacon_active": {
+      "frame": {
+        "x": 401,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "bloom_beacon",
+        "active"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_bloom_beacon_idle": {
+      "frame": {
+        "x": 434,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "bloom_beacon",
+        "idle"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_compost_bin_active": {
+      "frame": {
+        "x": 467,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "compost_bin",
+        "active"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_compost_bin_idle": {
+      "frame": {
+        "x": 500,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "compost_bin",
+        "idle"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_drip_line_active": {
+      "frame": {
+        "x": 533,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "drip_line",
+        "active"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_drip_line_hose_f1": {
+      "frame": {
+        "x": 566,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.53125
+      },
+      "anchorX": 16,
+      "anchorY": 17,
+      "collision": {
+        "type": "hose",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": null,
+      "tags": [
+        "device",
+        "drip-line",
+        "hose",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_drip_line_hose_f2": {
+      "frame": {
+        "x": 599,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.53125
+      },
+      "anchorX": 16,
+      "anchorY": 17,
+      "collision": {
+        "type": "hose",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": null,
+      "tags": [
+        "device",
+        "drip-line",
+        "hose",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_drip_line_idle": {
+      "frame": {
+        "x": 632,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "drip_line",
+        "idle"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_harvest_gnome_grab_ne_01": {
+      "frame": {
+        "x": 665,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "grab"
+      ],
+      "direction": "ne",
+      "timingMs": 180
+    },
+    "dev_harvest_gnome_grab_ne_02": {
+      "frame": {
+        "x": 690,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "grab"
+      ],
+      "direction": "ne",
+      "timingMs": 180
+    },
+    "dev_harvest_gnome_grab_se_01": {
+      "frame": {
+        "x": 715,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "grab"
+      ],
+      "direction": "se",
+      "timingMs": 180
+    },
+    "dev_harvest_gnome_grab_se_02": {
+      "frame": {
+        "x": 740,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "grab"
+      ],
+      "direction": "se",
+      "timingMs": 180
+    },
+    "dev_harvest_gnome_walk_ne_01": {
+      "frame": {
+        "x": 765,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "walk"
+      ],
+      "direction": "ne",
+      "timingMs": 125
+    },
+    "dev_harvest_gnome_walk_ne_02": {
+      "frame": {
+        "x": 790,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "walk"
+      ],
+      "direction": "ne",
+      "timingMs": 125
+    },
+    "dev_harvest_gnome_walk_ne_03": {
+      "frame": {
+        "x": 815,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "walk"
+      ],
+      "direction": "ne",
+      "timingMs": 125
+    },
+    "dev_harvest_gnome_walk_ne_04": {
+      "frame": {
+        "x": 840,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "walk"
+      ],
+      "direction": "ne",
+      "timingMs": 125
+    },
+    "dev_harvest_gnome_walk_se_01": {
+      "frame": {
+        "x": 865,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "walk"
+      ],
+      "direction": "se",
+      "timingMs": 125
+    },
+    "dev_harvest_gnome_walk_se_02": {
+      "frame": {
+        "x": 890,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "walk"
+      ],
+      "direction": "se",
+      "timingMs": 125
+    },
+    "dev_harvest_gnome_walk_se_03": {
+      "frame": {
+        "x": 915,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "walk"
+      ],
+      "direction": "se",
+      "timingMs": 125
+    },
+    "dev_harvest_gnome_walk_se_04": {
+      "frame": {
+        "x": 940,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.8333333333333334
+      },
+      "anchorX": 12,
+      "anchorY": 20,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "device",
+        "harvest-gnome",
+        "walk"
+      ],
+      "direction": "se",
+      "timingMs": 125
+    },
+    "dev_scarecrow_active": {
+      "frame": {
+        "x": 965,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "scarecrow",
+        "active"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_scarecrow_idle": {
+      "frame": {
+        "x": 1,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "scarecrow",
+        "idle"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_seed_slinger_active": {
+      "frame": {
+        "x": 34,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "seed_slinger",
+        "active"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_seed_slinger_idle": {
+      "frame": {
+        "x": 67,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "seed_slinger",
+        "idle"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_sprinkler_totem_active": {
+      "frame": {
+        "x": 100,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "sprinkler_totem",
+        "active"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_sprinkler_totem_idle": {
+      "frame": {
+        "x": 133,
+        "y": 50,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      },
+      "tags": [
+        "device",
+        "sprinkler_totem",
+        "idle"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "devices.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {
+    "dev_sprinkler_totem_state": {
+      "atlas": "devices",
+      "frames": [
+        "dev_sprinkler_totem_idle",
+        "dev_sprinkler_totem_active"
+      ],
+      "fps": 4,
+      "frameDurationMs": 250,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "dev_drip_line_state": {
+      "atlas": "devices",
+      "frames": [
+        "dev_drip_line_idle",
+        "dev_drip_line_active"
+      ],
+      "fps": 4,
+      "frameDurationMs": 250,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "dev_seed_slinger_state": {
+      "atlas": "devices",
+      "frames": [
+        "dev_seed_slinger_idle",
+        "dev_seed_slinger_active"
+      ],
+      "fps": 4,
+      "frameDurationMs": 250,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "dev_compost_bin_state": {
+      "atlas": "devices",
+      "frames": [
+        "dev_compost_bin_idle",
+        "dev_compost_bin_active"
+      ],
+      "fps": 4,
+      "frameDurationMs": 250,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "dev_scarecrow_state": {
+      "atlas": "devices",
+      "frames": [
+        "dev_scarecrow_idle",
+        "dev_scarecrow_active"
+      ],
+      "fps": 4,
+      "frameDurationMs": 250,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "dev_bloom_beacon_state": {
+      "atlas": "devices",
+      "frames": [
+        "dev_bloom_beacon_idle",
+        "dev_bloom_beacon_active"
+      ],
+      "fps": 4,
+      "frameDurationMs": 250,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "device",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": {
+        "tiles": 1
+      }
+    },
+    "dev_harvest_gnome_walk_se": {
+      "atlas": "devices",
+      "frames": [
+        "dev_harvest_gnome_walk_se_01",
+        "dev_harvest_gnome_walk_se_02",
+        "dev_harvest_gnome_walk_se_03",
+        "dev_harvest_gnome_walk_se_04"
+      ],
+      "fps": 8,
+      "frameDurationMs": 125,
+      "direction": "se",
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "dev_harvest_gnome_grab_se": {
+      "atlas": "devices",
+      "frames": [
+        "dev_harvest_gnome_grab_se_01",
+        "dev_harvest_gnome_grab_se_02"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": "se",
+      "loop": false,
+      "collision": null,
+      "footprint": null
+    },
+    "dev_barrow_bot_roll_se_empty": {
+      "atlas": "devices",
+      "frames": [
+        "dev_barrow_bot_roll_se_empty_01",
+        "dev_barrow_bot_roll_se_empty_02",
+        "dev_barrow_bot_roll_se_empty_03",
+        "dev_barrow_bot_roll_se_empty_04"
+      ],
+      "fps": 10,
+      "frameDurationMs": 100,
+      "direction": "se",
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "dev_barrow_bot_roll_se_loaded": {
+      "atlas": "devices",
+      "frames": [
+        "dev_barrow_bot_roll_se_loaded_01",
+        "dev_barrow_bot_roll_se_loaded_02",
+        "dev_barrow_bot_roll_se_loaded_03",
+        "dev_barrow_bot_roll_se_loaded_04"
+      ],
+      "fps": 10,
+      "frameDurationMs": 100,
+      "direction": "se",
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "dev_harvest_gnome_walk_ne": {
+      "atlas": "devices",
+      "frames": [
+        "dev_harvest_gnome_walk_ne_01",
+        "dev_harvest_gnome_walk_ne_02",
+        "dev_harvest_gnome_walk_ne_03",
+        "dev_harvest_gnome_walk_ne_04"
+      ],
+      "fps": 8,
+      "frameDurationMs": 125,
+      "direction": "ne",
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "dev_harvest_gnome_grab_ne": {
+      "atlas": "devices",
+      "frames": [
+        "dev_harvest_gnome_grab_ne_01",
+        "dev_harvest_gnome_grab_ne_02"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": "ne",
+      "loop": false,
+      "collision": null,
+      "footprint": null
+    },
+    "dev_barrow_bot_roll_ne_empty": {
+      "atlas": "devices",
+      "frames": [
+        "dev_barrow_bot_roll_ne_empty_01",
+        "dev_barrow_bot_roll_ne_empty_02",
+        "dev_barrow_bot_roll_ne_empty_03",
+        "dev_barrow_bot_roll_ne_empty_04"
+      ],
+      "fps": 10,
+      "frameDurationMs": 100,
+      "direction": "ne",
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "dev_barrow_bot_roll_ne_loaded": {
+      "atlas": "devices",
+      "frames": [
+        "dev_barrow_bot_roll_ne_loaded_01",
+        "dev_barrow_bot_roll_ne_loaded_02",
+        "dev_barrow_bot_roll_ne_loaded_03",
+        "dev_barrow_bot_roll_ne_loaded_04"
+      ],
+      "fps": 10,
+      "frameDurationMs": 100,
+      "direction": "ne",
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    }
+  }
+}

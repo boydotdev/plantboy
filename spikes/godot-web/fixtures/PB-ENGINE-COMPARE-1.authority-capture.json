@@ -1,0 +1,15 @@
+{
+  "fixture": "PB-ENGINE-COMPARE-1-authority-capture",
+  "schemaVersion": 1,
+  "status": "blocked-by-authority-seed-validation",
+  "source": {
+    "implementationCommit": "abef6155172667ff68bc445ff1083c342749b1b5",
+    "dirty": false,
+    "requestedSeed": "engine-migration-scope-v1",
+    "attemptedAuthoritySeed": "engine-migration-scope-v1",
+    "authority": "@plantboy/sim FixedStepAuthorityHost (solo)",
+    "acceptedSeedFormat": "exactly five lowercase ASCII words"
+  },
+  "error": "Run seeds must contain exactly five ASCII words",
+  "nextStep": "Choose and record a canonical normalization from the required literal seed to the authority's five-word seed format; do not substitute one implicitly."
+}

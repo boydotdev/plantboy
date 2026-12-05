@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "assetId": "tile_uni_tilled_dry",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/tile_uni_tilled_dry/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "approved_stylized_concept",
+  "prompt": "Use case: stylized-concept\nAsset type: editable Blender modeling concept for the engine-neutral GLB proof asset tile_uni_tilled_dry\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the semantic-state reference, tile_uni_tilled_dry.png.\nPrimary request: Create an original clean stylized 3D maquette concept for a one-tile dry tilled garden-plot module at exactly 1.00 m \u00d7 1.00 m in X/Z and only 0.10 m thick, with the playable top surface at Y=0.\nScene/backdrop: uncluttered matte warm-light-gray studio background; no world environment.\nSubject: one simple square low-profile tilled soil tile seen from a gentle three-quarter concept angle, shallow rounded dark soil edge, broad orderly soft furrows across the top, small direction-neutral soil clumps, no sprouts and no water. It must read as a place to plant and meet seamless neighboring plots.\nStyle/medium: original handcrafted storybook low-poly 3D game maquette; chunky rounded forms, simple faceted geometry, not pixel art.\nComposition/framing: one isolated full tile, entire square silhouette visible and centered; contact with studio ground readable.\nLighting/mood: gentle top-left/NW studio light, warm and welcoming, no hiding shadow.\nColor palette: Plantboy rich soil/bark browns, cream dry-earth highlight, restrained plum crease accent.\nMaterials/textures: matte loose soil, no baked cast shadow, no photorealistic dirt noise.\nText (verbatim): \"\"\nConstraints: Preserve one-meter modular tile semantics; no plant, pot, tool, watering can, fence, stone, character, water, raised mound, extra tile, scenery, text, logo, watermark, platform, third-party character, or copyrighted input. Furrows remain clean and rotation-friendly for modular use.\nAvoid: diamond-only sprite treatment, pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism, perspective distortion.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/universal/tile_uni_tilled_dry.png",
+      "role": "semantic_state_reference",
+      "sha256": "992c33f3f98afa1a64184902d970f5d88c7ad28b357137a93a06247a9216fbf5"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/tile_uni_tilled_dry/concept_v001.png",
+    "sha256": "e2077b03d848160d536e53ec766199f67815be1ed7361acf49962cdd4cf0ff51"
+  }
+}

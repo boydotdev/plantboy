@@ -1,0 +1,26 @@
+{
+  "engine": "Godot",
+  "version": "4.7.1-stable",
+  "releaseDate": "2026-07-14",
+  "channel": "stable",
+  "editor": {
+    "host": "macos-universal",
+    "url": "https://github.com/godotengine/godot/releases/download/4.7.1-stable/Godot_v4.7.1-stable_macos.universal.zip",
+    "sha512": "a5c6443e193829de9a3237b57ef5e01c23839888900e241543da0dd4bac1050125e19469f0cca9a9958ac346070d98cab8e5d6aee16b181c6d06cda86bd07224"
+  },
+  "exportTemplates": {
+    "url": "https://github.com/godotengine/godot/releases/download/4.7.1-stable/Godot_v4.7.1-stable_export_templates.tpz",
+    "sha512": "afcc83d8d3d298038f19c58744a0d660fa75dd4baa33cb55d1011bb2565a2a8c2381728924564cb909e37c205a23f21b521b23bd057993afd43ae4da0b2f9d47",
+    "templateDirectory": "4.7.1.stable"
+  },
+  "webExport": {
+    "renderer": "gl_compatibility",
+    "threads": false,
+    "extensions": false,
+    "pwa": false
+  },
+  "provenance": {
+    "releaseArchive": "https://godotengine.org/download/archive/",
+    "checksums": "https://github.com/godotengine/godot/releases/download/4.7.1-stable/SHA512-SUMS.txt"
+  }
+}

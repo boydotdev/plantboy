@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "assetId": "dev_well",
+  "tool": {
+    "blender": "5.2.0 LTS",
+    "mode": "factory-startup disposable import"
+  },
+  "sourceGlbSha256": "f2c376305a2b9e61c8f93442a8fec8636195b613b8b86b620dcb98b64a851f7a",
+  "checks": {
+    "importCompleted": true,
+    "embeddedResourcesOnly": true,
+    "root": "ROOT_dev_well",
+    "dimensionsMeters": [
+      1.01,
+      1.185,
+      0.98
+    ],
+    "materials": [
+      "MAT_dev_well_stone",
+      "MAT_dev_well_wood"
+    ],
+    "joints": [],
+    "clips": [],
+    "counts": {
+      "triangles": 352,
+      "materials": 2,
+      "joints": 0,
+      "textures": 0
+    }
+  },
+  "pass": true,
+  "errors": []
+}

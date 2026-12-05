@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target": "ES2024",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noImplicitOverride": true,
+    "noImplicitReturns": true,
+    "noUncheckedIndexedAccess": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "exactOptionalPropertyTypes": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noFallthroughCasesInSwitch": true,
+    "useUnknownInCatchVariables": true,
+    "isolatedModules": true,
+    "verbatimModuleSyntax": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "resolveJsonModule": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "baseUrl": ".",
+    "paths": {
+      "@plantboy/contracts": ["packages/contracts/src/index.ts"],
+      "@plantboy/content": ["packages/content/src/index.ts"],
+      "@plantboy/sim": ["packages/sim/src/index.ts"],
+      "@plantboy/protocol": ["packages/protocol/src/index.ts"],
+      "@plantboy/persistence": ["packages/persistence/src/index.ts"],
+      "@plantboy/persistence/sqlite": ["packages/persistence/src/sqlite.ts"],
+      "@plantboy/renderer": ["packages/renderer/src/index.ts"],
+      "@plantboy/engine-client": ["packages/engine-client/src/index.ts"],
+      "@plantboy/ui": ["packages/ui/src/index.ts"],
+      "@plantboy/audio": ["packages/audio/src/index.ts"]
+    }
+  }
+}

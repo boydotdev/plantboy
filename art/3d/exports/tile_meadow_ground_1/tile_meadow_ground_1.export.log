@@ -1,0 +1,10 @@
+asset_id=tile_meadow_ground_1
+blender=5.2.0 LTS
+export_profile=plantboy_gltf_core_v1
+format=glTF 2.0 Binary (.glb)
+axes=+Y up, +Z forward, right-handed
+compression=none
+lod_exempt=true
+dimensions_meters=[1.0, 0.12, 1.0]
+source=art/3d/source/tile_meadow_ground_1/tile_meadow_ground_1.blend
+output=art/3d/exports/tile_meadow_ground_1/tile_meadow_ground_1_lod0.glb

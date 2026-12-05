@@ -1,0 +1,55 @@
+{
+  "fixtureId": "PB-ENGINE-COMPARE-1",
+  "schemaVersion": 1,
+  "sourceBaseline": "abef6155172667ff68bc445ff1083c342749b1b5",
+  "tier": "L40",
+  "mode": "render-only-composition",
+  "files": [
+    {
+      "file": "l40.presentation-stream.json.gz",
+      "bytes": 826952,
+      "sha256": "6f98a7986dcf8047e905c071e3f5cae702818eeae4fede1db6bff86d45188d73",
+      "uncompressedBytes": 80816436,
+      "uncompressedSha256": "cf0543f640d5e479292f7417f65099e97df25b6a739c0e193da8a6d9974ecdb4"
+    },
+    {
+      "file": "input-trace.json",
+      "bytes": 191436,
+      "sha256": "da65c4361b65841d9965530824b034482e58b39184a08d3c855c1fdda805cef1"
+    },
+    {
+      "file": "authority-provenance.json",
+      "bytes": 818843,
+      "sha256": "e6c43d18bda3d6c45e991ec7b7d598d4065ec077953c1da0ccd9318fcb9e2ea7"
+    }
+  ],
+  "cadence": {
+    "sampleIntervalMs": 50,
+    "warmupMs": 15000,
+    "measuredMs": 120000,
+    "presentationDelayMs": {
+      "solo": 33,
+      "roomShaped": 100
+    }
+  },
+  "composition": {
+    "staticRecords": 171,
+    "dynamic": {
+      "actor": 2,
+      "plant": 25,
+      "device": 6,
+      "hazard": 3,
+      "pickup": 2,
+      "vfx": 1,
+      "indicator": 1,
+      "total": 40
+    }
+  },
+  "finalSnapshot": {
+    "tick": 2700,
+    "gardenTick": 2422,
+    "checksum": "e1789d0982da593d89379aa103e8f0fedc252f0e2a1bd2c08b61906b531afe74",
+    "checksumVerified": true,
+    "restoreVerified": true
+  }
+}

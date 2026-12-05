@@ -1,0 +1,131 @@
+{
+  "task": 1656,
+  "date": "2026-09-04",
+  "build": "npm run build: passed (TypeScript, content import, Vite production build)",
+  "browser": "Google Chrome 152, visible window, ANGLE Metal / Apple M4",
+  "method": "15-second requestAnimationFrame sample, counting only callbacks after actual WebGL draw calls; 60 Hz presentation schedule; ordinary player inputs during the desktop and phone samples.",
+  "samples": [
+    {
+      "name": "desktop",
+      "durationMs": 15003.2,
+      "frames": 1675,
+      "renderedFrames": 900,
+      "fps": 111.64284952543457,
+      "renderedFps": 59.98720273008425,
+      "medianMs": 8.300000000001091,
+      "p95Ms": 16.40000000000009,
+      "p99Ms": 17.100000000000364,
+      "over33ms": 0,
+      "overflow": {
+        "viewport": 1440,
+        "document": 1440
+      },
+      "errors": []
+    },
+    {
+      "name": "phone",
+      "durationMs": 15002.3,
+      "frames": 1625,
+      "renderedFrames": 900,
+      "fps": 108.31672476886878,
+      "renderedFps": 59.9908014104504,
+      "medianMs": 8.399999999999636,
+      "p95Ms": 16.600000000000364,
+      "p99Ms": 17.299999999999272,
+      "over33ms": 0,
+      "overflow": {
+        "viewport": 390,
+        "document": 390
+      },
+      "errors": []
+    }
+  ],
+  "populatedGarden": {
+    "viewport": "1440x900",
+    "plants": 7,
+    "machine": "center-bed Sprinkler Totem",
+    "durationMs": 15001.9,
+    "renderedFrames": 900,
+    "renderedFps": 59.99240096254475
+  },
+  "playthrough": [
+    "Starter Care: Bloom 25 to 73",
+    "Bought and placed a 35-Bloom sprinkler in the center bed",
+    "Planted seven Radishes, observed automatic watering, and harvested",
+    "Rang the bell, selected Swift Boots from the draft, entered season 2 with quota 80",
+    "Planted higher-tier crops and continued Care"
+  ],
+  "artIterations": [
+    "Built 150 models and poses through Blender MCP; rendered and packed for Pixi",
+    "Compared actual play screenshots with the imagegen targets",
+    "Warmed materials and lighting, softened color variation, rounded and deepened soil, reshaped foliage, and refined selection/care cues",
+    "Changed shadows to reusable sprites and added a fixed 60 Hz presentation schedule"
+  ],
+  "limits": [
+    "Phone result is viewport/touch emulation on the same Mac, not a physical-phone measurement.",
+    "No maximum-population multiplayer soak or full automated test suite was run.",
+    "Headless Chrome on this host paced even a blank page around 20 fps; final results use visible Chrome."
+  ],
+  "screenshots": [
+    "../concepts/overhaul/in-game-desktop.png",
+    "../concepts/overhaul/in-game-phone.png",
+    "../concepts/overhaul/in-game-populated.png",
+    "../concepts/overhaul/in-game-draft.png",
+    "../concepts/overhaul/in-game-phone-populated.png",
+    "../concepts/overhaul/in-game-phone-bench.png",
+    "../concepts/overhaul/in-game-phone-draft.png"
+  ],
+  "mobileRefinement": {
+    "requestedBy": "Will message 7165: mobile is the main use case",
+    "layouts": [
+      {
+        "width": 390,
+        "height": 844
+      },
+      {
+        "width": 375,
+        "height": 667
+      },
+      {
+        "width": 430,
+        "height": 932
+      },
+      {
+        "width": 844,
+        "height": 390
+      }
+    ],
+    "horizontalOverflow": false,
+    "input": "Chrome CDP touchStart/touchMove/touchEnd/touchCancel and Playwright touchscreen taps, desktop device emulation at 2x resolution",
+    "populatedGarden": {
+      "viewport": "390x844",
+      "zoom": 3,
+      "plants": 7,
+      "machine": "center-bed Sprinkler Totem",
+      "durationMs": 15001.900000000001,
+      "renderedFrames": 900,
+      "renderedFps": 59.992400962544735,
+      "medianMs": 16.69999999999891,
+      "p95Ms": 25.399999999997817,
+      "p99Ms": 26.700000000000728,
+      "over33ms": 0
+    },
+    "playthrough": [
+      "Tap on mature crop leaves targets tile (0,0), harvests 12 Bloom: 25 to 37",
+      "Held Care waters and harvests remaining starters: 37 to 73 Bloom",
+      "Bought and placed a sprinkler on the center bed by touch: 73 to 38 Bloom",
+      "Planted seven Radishes by touch: 38 to 3 Bloom; observed automatic watering",
+      "Held Care to harvest: 3 to 78 Bloom",
+      "Tapped the bell and selected a power; entered season 2 with quota 80"
+    ],
+    "gestures": [
+      "A drag longer than two seconds emits movement followed by stop, no contextual action",
+      "Pinch emits no contextual planting or harvesting commands",
+      "touchCancel stops movement",
+      "Joystick knob follows deflection and returns to center on release",
+      "Seed pouch swipes horizontally (observed scrollLeft 85)",
+      "Remove healthy crops: short hold cancels, full two-second hold uproots the selected crop"
+    ],
+    "errors": []
+  }
+}

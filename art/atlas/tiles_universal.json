@@ -1,0 +1,2292 @@
+{
+  "frames": {
+    "dev_well_f1": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "structure",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": null,
+      "tags": [
+        "structure",
+        "well",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "dev_well_f2": {
+      "frame": {
+        "x": 34,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "structure",
+        "w": 1,
+        "h": 1
+      },
+      "footprint": null,
+      "tags": [
+        "structure",
+        "well",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_potting_bench_alarm": {
+      "frame": {
+        "x": 67,
+        "y": 1,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.984375
+      },
+      "anchorX": 32,
+      "anchorY": 63,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "potting-bench",
+        "alarm"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_potting_bench_asleep": {
+      "frame": {
+        "x": 132,
+        "y": 1,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.984375
+      },
+      "anchorX": 32,
+      "anchorY": 63,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "potting-bench",
+        "asleep"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_potting_bench_blink_f1": {
+      "frame": {
+        "x": 197,
+        "y": 1,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.984375
+      },
+      "anchorX": 32,
+      "anchorY": 63,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "structure",
+        "potting-bench",
+        "blink",
+        "overlay"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_potting_bench_blink_f2": {
+      "frame": {
+        "x": 262,
+        "y": 1,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.984375
+      },
+      "anchorX": 32,
+      "anchorY": 63,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "structure",
+        "potting-bench",
+        "blink",
+        "overlay"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_potting_bench_happy": {
+      "frame": {
+        "x": 327,
+        "y": 1,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.984375
+      },
+      "anchorX": 32,
+      "anchorY": 63,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "potting-bench",
+        "happy"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_potting_bench_neutral": {
+      "frame": {
+        "x": 392,
+        "y": 1,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.984375
+      },
+      "anchorX": 32,
+      "anchorY": 63,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "potting-bench",
+        "neutral"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_potting_bench_worried": {
+      "frame": {
+        "x": 457,
+        "y": 1,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.984375
+      },
+      "anchorX": 32,
+      "anchorY": 63,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "potting-bench",
+        "worried"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_world_tree_sapling": {
+      "frame": {
+        "x": 522,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9895833333333334
+      },
+      "anchorX": 32,
+      "anchorY": 95,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "world-tree",
+        "sapling"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_world_tree_sway_f1": {
+      "frame": {
+        "x": 587,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9895833333333334
+      },
+      "anchorX": 32,
+      "anchorY": 95,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "world-tree",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_world_tree_sway_f2": {
+      "frame": {
+        "x": 652,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9895833333333334
+      },
+      "anchorX": 32,
+      "anchorY": 95,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "world-tree",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_world_tree_sway_f3": {
+      "frame": {
+        "x": 717,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9895833333333334
+      },
+      "anchorX": 32,
+      "anchorY": 95,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "world-tree",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "struct_world_tree_sway_f4": {
+      "frame": {
+        "x": 782,
+        "y": 1,
+        "w": 64,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 96
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 96
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9895833333333334
+      },
+      "anchorX": 32,
+      "anchorY": 95,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      },
+      "tags": [
+        "structure",
+        "world-tree",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_blob_shadow": {
+      "frame": {
+        "x": 847,
+        "y": 1,
+        "w": 24,
+        "h": 12
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 12
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 12
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 6,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "shadow"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_blocked_cell": {
+      "frame": {
+        "x": 872,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "blocked"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_corner_ne_f1": {
+      "frame": {
+        "x": 905,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_corner_ne_f2": {
+      "frame": {
+        "x": 938,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_corner_nw_f1": {
+      "frame": {
+        "x": 971,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_corner_nw_f2": {
+      "frame": {
+        "x": 1,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_corner_se_f1": {
+      "frame": {
+        "x": 34,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_corner_se_f2": {
+      "frame": {
+        "x": 67,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_corner_sw_f1": {
+      "frame": {
+        "x": 100,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_corner_sw_f2": {
+      "frame": {
+        "x": 133,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_edge_e_f1": {
+      "frame": {
+        "x": 166,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_edge_e_f2": {
+      "frame": {
+        "x": 199,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_edge_n_f1": {
+      "frame": {
+        "x": 232,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_edge_n_f2": {
+      "frame": {
+        "x": 265,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_edge_s_f1": {
+      "frame": {
+        "x": 298,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_edge_s_f2": {
+      "frame": {
+        "x": 331,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_edge_w_f1": {
+      "frame": {
+        "x": 364,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_edge_w_f2": {
+      "frame": {
+        "x": 397,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "water-edge",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_entrance_marker": {
+      "frame": {
+        "x": 430,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "entrance"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_expansion_outline": {
+      "frame": {
+        "x": 463,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "expansion"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_hazard_warning": {
+      "frame": {
+        "x": 496,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "overlay",
+        "hazard_warning"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_height_high": {
+      "frame": {
+        "x": 529,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "overlay",
+        "height_high"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_height_low": {
+      "frame": {
+        "x": 562,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "overlay",
+        "height_low"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_ice_crystal_chunk": {
+      "frame": {
+        "x": 595,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "resource",
+        "ice"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_molehill": {
+      "frame": {
+        "x": 628,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "hazard",
+        "mole"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_pond_f1": {
+      "frame": {
+        "x": 661,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "pond",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_pond_f2": {
+      "frame": {
+        "x": 694,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "pond",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_rot_stage1_f1": {
+      "frame": {
+        "x": 727,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "rot",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_rot_stage1_f2": {
+      "frame": {
+        "x": 760,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "rot",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_rot_stage2_f1": {
+      "frame": {
+        "x": 793,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "rot",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_rot_stage2_f2": {
+      "frame": {
+        "x": 826,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "rot",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_rot_stage3_f1": {
+      "frame": {
+        "x": 859,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "rot",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_rot_stage3_f2": {
+      "frame": {
+        "x": 892,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "rot",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_seed_soil": {
+      "frame": {
+        "x": 925,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "seed"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_spawn_marker": {
+      "frame": {
+        "x": 958,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "spawn"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_tilled_dry": {
+      "frame": {
+        "x": 991,
+        "y": 98,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "dry"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_tilled_highlight": {
+      "frame": {
+        "x": 1,
+        "y": 131,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "highlight"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_tilled_wet": {
+      "frame": {
+        "x": 34,
+        "y": 131,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "plot",
+        "wet"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_weather_heat": {
+      "frame": {
+        "x": 67,
+        "y": 131,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "overlay",
+        "weather_heat"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_weather_rain": {
+      "frame": {
+        "x": 100,
+        "y": 131,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "overlay",
+        "weather_rain"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_uni_weather_snow": {
+      "frame": {
+        "x": 133,
+        "y": 131,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "universal",
+        "overlay",
+        "weather_snow"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "vfx_world_tree_bloom_f1": {
+      "frame": {
+        "x": 166,
+        "y": 131,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 32,
+      "anchorY": 32,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "world-tree",
+        "bloom",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "vfx_world_tree_bloom_f2": {
+      "frame": {
+        "x": 231,
+        "y": 131,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 32,
+      "anchorY": 32,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "world-tree",
+        "bloom",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "tiles_universal.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {
+    "struct_world_tree_sway": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "struct_world_tree_sway_f1",
+        "struct_world_tree_sway_f2",
+        "struct_world_tree_sway_f3",
+        "struct_world_tree_sway_f4"
+      ],
+      "fps": 4,
+      "frameDurationMs": 250,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "structure",
+        "w": 2,
+        "h": 2
+      },
+      "footprint": {
+        "tiles": 4
+      }
+    },
+    "struct_potting_bench_blink": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "struct_potting_bench_blink_f1",
+        "struct_potting_bench_blink_f2"
+      ],
+      "fps": 8,
+      "frameDurationMs": 125,
+      "direction": null,
+      "loop": false,
+      "collision": null,
+      "footprint": {
+        "tiles": 4
+      }
+    },
+    "tile_uni_rot_stage1": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_rot_stage1_f1",
+        "tile_uni_rot_stage1_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_rot_stage2": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_rot_stage2_f1",
+        "tile_uni_rot_stage2_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_rot_stage3": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_rot_stage3_f1",
+        "tile_uni_rot_stage3_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_edge_n": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_edge_n_f1",
+        "tile_uni_edge_n_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_edge_s": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_edge_s_f1",
+        "tile_uni_edge_s_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_edge_e": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_edge_e_f1",
+        "tile_uni_edge_e_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_edge_w": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_edge_w_f1",
+        "tile_uni_edge_w_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_corner_ne": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_corner_ne_f1",
+        "tile_uni_corner_ne_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_corner_nw": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_corner_nw_f1",
+        "tile_uni_corner_nw_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_corner_se": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_corner_se_f1",
+        "tile_uni_corner_se_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_corner_sw": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_corner_sw_f1",
+        "tile_uni_corner_sw_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "tile_uni_pond": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "tile_uni_pond_f1",
+        "tile_uni_pond_f2"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "dev_well": {
+      "atlas": "tiles_universal",
+      "frames": [
+        "dev_well_f1",
+        "dev_well_f2"
+      ],
+      "fps": 4,
+      "frameDurationMs": 250,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    }
+  }
+}

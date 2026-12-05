@@ -1,0 +1,427 @@
+{
+  "frames": {
+    "tile_marsh_decor_dragonfly": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "decor",
+        "dragonfly"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_marsh_decor_mangrove": {
+      "frame": {
+        "x": 34,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "decor",
+        "mangrove"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_marsh_decor_puddle": {
+      "frame": {
+        "x": 67,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "decor",
+        "puddle"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_marsh_decor_reeds": {
+      "frame": {
+        "x": 100,
+        "y": 1,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.9791666666666666
+      },
+      "anchorX": 16,
+      "anchorY": 47,
+      "collision": {
+        "type": "decor",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "decor",
+        "reeds"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_marsh_ground_1": {
+      "frame": {
+        "x": 133,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_marsh_ground_2": {
+      "frame": {
+        "x": 166,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_marsh_ground_3": {
+      "frame": {
+        "x": 199,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_marsh_ground_4": {
+      "frame": {
+        "x": 232,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "ground",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "ground",
+        "variant"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_marsh_node_reed_clump_f1": {
+      "frame": {
+        "x": 265,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "resource-node",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "resource-node",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "tile_marsh_node_reed_clump_f2": {
+      "frame": {
+        "x": 298,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.96875
+      },
+      "anchorX": 16,
+      "anchorY": 31,
+      "collision": {
+        "type": "resource-node",
+        "walkable": true
+      },
+      "footprint": null,
+      "tags": [
+        "tile",
+        "marsh",
+        "resource-node",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "tiles_marsh.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {
+    "tile_marsh_node_reed_clump": {
+      "atlas": "tiles_marsh",
+      "frames": [
+        "tile_marsh_node_reed_clump_f1",
+        "tile_marsh_node_reed_clump_f2"
+      ],
+      "fps": 5,
+      "frameDurationMs": 200,
+      "direction": null,
+      "loop": true,
+      "collision": {
+        "type": "resource-node",
+        "walkable": true
+      },
+      "footprint": null
+    }
+  }
+}

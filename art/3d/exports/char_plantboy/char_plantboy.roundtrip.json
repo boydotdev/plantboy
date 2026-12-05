@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "assetId": "char_plantboy",
+  "tool": {
+    "blender": "5.2.0 LTS",
+    "mode": "factory-startup disposable import"
+  },
+  "sourceGlbSha256": "75acf3586b69df25e2be713e633235ce13840c6a834c4a87c2b37f41584f1d9b",
+  "checks": {
+    "importCompleted": true,
+    "embeddedResourcesOnly": true,
+    "root": "ROOT_char_plantboy",
+    "dimensionsMeters": [
+      0.79,
+      1.3294,
+      0.660911
+    ],
+    "materials": [
+      "MAT_char_plantboy_body",
+      "MAT_char_plantboy_outfit"
+    ],
+    "joints": [
+      "JNT_hand_r",
+      "JNT_head",
+      "JNT_root",
+      "JNT_spine"
+    ],
+    "clips": [
+      "idle",
+      "walk",
+      "water"
+    ],
+    "counts": {
+      "triangles": 496,
+      "materials": 2,
+      "joints": 4,
+      "textures": 0
+    }
+  },
+  "pass": true,
+  "errors": []
+}

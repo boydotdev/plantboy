@@ -1,0 +1,918 @@
+{
+  "frames": {
+    "crit_bee_f1": {
+      "frame": {
+        "x": 1,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.6875
+      },
+      "anchorX": 8,
+      "anchorY": 11,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "critter",
+        "bee",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "crit_bee_f2": {
+      "frame": {
+        "x": 18,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.6875
+      },
+      "anchorX": 8,
+      "anchorY": 11,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "critter",
+        "bee",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "crit_puffbean_seed_f1": {
+      "frame": {
+        "x": 35,
+        "y": 1,
+        "w": 8,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 8
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.875
+      },
+      "anchorX": 4,
+      "anchorY": 7,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "critter",
+        "puffbean-seed",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "crit_puffbean_seed_f2": {
+      "frame": {
+        "x": 44,
+        "y": 1,
+        "w": 8,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 8
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.875
+      },
+      "anchorX": 4,
+      "anchorY": 7,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "critter",
+        "puffbean-seed",
+        "animated"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_aphid_crawl_01": {
+      "frame": {
+        "x": 53,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 8,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "aphid",
+        "crawl"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_aphid_crawl_02": {
+      "frame": {
+        "x": 70,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 8,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "aphid",
+        "crawl"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_aphid_squash_01": {
+      "frame": {
+        "x": 87,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 8,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "aphid",
+        "squash"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_aphid_squash_02": {
+      "frame": {
+        "x": 104,
+        "y": 1,
+        "w": 16,
+        "h": 16
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 16
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 16
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 8,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "aphid",
+        "squash"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_crow_fly_01": {
+      "frame": {
+        "x": 121,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 16,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "crow",
+        "fly"
+      ],
+      "direction": null,
+      "timingMs": 120
+    },
+    "haz_crow_fly_02": {
+      "frame": {
+        "x": 154,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 16,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "crow",
+        "fly"
+      ],
+      "direction": null,
+      "timingMs": 120
+    },
+    "haz_crow_fly_03": {
+      "frame": {
+        "x": 187,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 16,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "crow",
+        "fly"
+      ],
+      "direction": null,
+      "timingMs": 120
+    },
+    "haz_crow_fly_04": {
+      "frame": {
+        "x": 220,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 16,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "crow",
+        "fly"
+      ],
+      "direction": null,
+      "timingMs": 120
+    },
+    "haz_crow_peck_01": {
+      "frame": {
+        "x": 253,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 16,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "crow",
+        "peck"
+      ],
+      "direction": null,
+      "timingMs": 180
+    },
+    "haz_crow_peck_02": {
+      "frame": {
+        "x": 286,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 16,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "crow",
+        "peck"
+      ],
+      "direction": null,
+      "timingMs": 180
+    },
+    "haz_drought_snap_icon": {
+      "frame": {
+        "x": 319,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 12,
+      "anchorY": 12,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "drought",
+        "icon"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_hail_shadow_01": {
+      "frame": {
+        "x": 344,
+        "y": 1,
+        "w": 16,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 8
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 4,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "hail",
+        "shadow"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_hail_shadow_02": {
+      "frame": {
+        "x": 361,
+        "y": 1,
+        "w": 16,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 16,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 16,
+        "h": 8
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "anchorX": 8,
+      "anchorY": 4,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "hail",
+        "shadow"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_hailstone_fall_01": {
+      "frame": {
+        "x": 378,
+        "y": 1,
+        "w": 8,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 8
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.875
+      },
+      "anchorX": 4,
+      "anchorY": 7,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "hail",
+        "fall"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_hailstone_shatter_01": {
+      "frame": {
+        "x": 387,
+        "y": 1,
+        "w": 8,
+        "h": 8
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 8,
+        "h": 8
+      },
+      "sourceSize": {
+        "w": 8,
+        "h": 8
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.875
+      },
+      "anchorX": 4,
+      "anchorY": 7,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "hail",
+        "shatter"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_mole_emerge_01": {
+      "frame": {
+        "x": 396,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.875
+      },
+      "anchorX": 12,
+      "anchorY": 21,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "mole",
+        "emerge"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_mole_emerge_02": {
+      "frame": {
+        "x": 421,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.875
+      },
+      "anchorX": 12,
+      "anchorY": 21,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "mole",
+        "emerge"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_mole_smug_01": {
+      "frame": {
+        "x": 446,
+        "y": 1,
+        "w": 24,
+        "h": 24
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 24,
+        "h": 24
+      },
+      "sourceSize": {
+        "w": 24,
+        "h": 24
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.875
+      },
+      "anchorX": 12,
+      "anchorY": 21,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "mole",
+        "smug"
+      ],
+      "direction": null,
+      "timingMs": null
+    },
+    "haz_rot_bloom_burst_01": {
+      "frame": {
+        "x": 471,
+        "y": 1,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      },
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "pivot": {
+        "x": 0.5,
+        "y": 0.75
+      },
+      "anchorX": 16,
+      "anchorY": 24,
+      "collision": null,
+      "footprint": null,
+      "tags": [
+        "hazard",
+        "rot-bloom"
+      ],
+      "direction": null,
+      "timingMs": null
+    }
+  },
+  "meta": {
+    "app": "Plantboy Asset Forge",
+    "version": "1.0.0",
+    "image": "hazards.png",
+    "format": "RGBA PNG-32",
+    "size": {
+      "w": 1024,
+      "h": 1024
+    },
+    "scale": "1",
+    "filter": "nearest",
+    "padding": 1,
+    "allowRotation": false,
+    "palette": "Plantboy 48"
+  },
+  "animations": {
+    "haz_aphid_crawl": {
+      "atlas": "hazards",
+      "frames": [
+        "haz_aphid_crawl_01",
+        "haz_aphid_crawl_02"
+      ],
+      "fps": 8,
+      "frameDurationMs": 125,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "haz_aphid_squash": {
+      "atlas": "hazards",
+      "frames": [
+        "haz_aphid_squash_01",
+        "haz_aphid_squash_02"
+      ],
+      "fps": 12,
+      "frameDurationMs": 83,
+      "direction": null,
+      "loop": false,
+      "collision": null,
+      "footprint": null
+    },
+    "haz_crow_fly": {
+      "atlas": "hazards",
+      "frames": [
+        "haz_crow_fly_01",
+        "haz_crow_fly_02",
+        "haz_crow_fly_03",
+        "haz_crow_fly_04"
+      ],
+      "fps": 8,
+      "frameDurationMs": 125,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "haz_crow_peck": {
+      "atlas": "hazards",
+      "frames": [
+        "haz_crow_peck_01",
+        "haz_crow_peck_02"
+      ],
+      "fps": 6,
+      "frameDurationMs": 167,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "haz_mole_emerge": {
+      "atlas": "hazards",
+      "frames": [
+        "haz_mole_emerge_01",
+        "haz_mole_emerge_02"
+      ],
+      "fps": 8,
+      "frameDurationMs": 125,
+      "direction": null,
+      "loop": false,
+      "collision": null,
+      "footprint": null
+    },
+    "crit_bee": {
+      "atlas": "hazards",
+      "frames": [
+        "crit_bee_f1",
+        "crit_bee_f2"
+      ],
+      "fps": 8,
+      "frameDurationMs": 125,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    },
+    "crit_puffbean_seed": {
+      "atlas": "hazards",
+      "frames": [
+        "crit_puffbean_seed_f1",
+        "crit_puffbean_seed_f2"
+      ],
+      "fps": 8,
+      "frameDurationMs": 125,
+      "direction": null,
+      "loop": true,
+      "collision": null,
+      "footprint": null
+    }
+  }
+}

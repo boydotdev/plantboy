@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 1,
+  "assetVersion": "0.1.0",
+  "assetId": "plant_sproutling_wilt",
+  "kind": "plant",
+  "budgetClass": "plant",
+  "source2dAssetIds": [
+    "plant_sproutling_wilt"
+  ],
+  "source2dAnimationIds": [
+    "plant_sproutling_condition"
+  ],
+  "unit": "meter",
+  "axes": {
+    "up": "+Y",
+    "forward": "+Z",
+    "handedness": "right"
+  },
+  "dimensionsMeters": [
+    0.735248,
+    0.751082,
+    0.72
+  ],
+  "heightSteps": 2,
+  "pivot": {
+    "kind": "soil_contact",
+    "translation": [
+      0,
+      0,
+      0
+    ]
+  },
+  "footprint": {
+    "anchorTile": [
+      0,
+      0
+    ],
+    "tiles": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "collision": {
+    "authority": "presentation_only",
+    "shape": "cylinder",
+    "center": [
+      0,
+      0.3,
+      0
+    ],
+    "radius": 0.36,
+    "height": 0.6
+  },
+  "materials": [
+    {
+      "role": "body",
+      "name": "MAT_plant_sproutling_wilt_body"
+    }
+  ],
+  "textures": [],
+  "rig": null,
+  "clips": [],
+  "sockets": [
+    {
+      "name": "SOCKET_ground_contact",
+      "parent": "ROOT_plant_sproutling_wilt",
+      "purpose": "soil contact"
+    }
+  ],
+  "lodExempt": true,
+  "lods": [
+    {
+      "level": 0,
+      "file": "art/3d/exports/plant_sproutling_wilt/plant_sproutling_wilt_lod0.glb",
+      "screenHeightCssPx": {
+        "minimum": 0
+      },
+      "appliesAt": [
+        "at_least_96",
+        "40_to_95",
+        "below_40"
+      ],
+      "triangleCount": 348
+    }
+  ],
+  "provenance": "art/3d/provenance/plant_sproutling_wilt/orthographic_v001.imagegen.json",
+  "rights": {
+    "status": "project_original",
+    "approved": true,
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "sha256": {
+    "styleReference": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4",
+    "keyArtReference": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520",
+    "semanticStateReference": "2212d089a758cfdd62bc287c1119213a161686b311af7dade470d94572d99673",
+    "concept": "cda2e6147ae1d0f9ec6dd8801974f5b04b89a1a0b367fade9a43283bfb5fdc7c",
+    "orthographic": "be0a6a304cbba642e4d77be4c1552a5b140b6f3cff2525db8bc35ed39c96a30c",
+    "sourceBlend": "78e5b34e4fac06c9e90c8c8c6aa2d1046a20a1a9979609d492c5849ff5bae748",
+    "lod0Glb": "c1a0ccc077759bebf22a56451583f4b59391de871c38a84f2104fb4d87104dbb",
+    "validationReport": "3b1db6058a075d7ed893d998628820d636eedec9400e6404c16e3be64458901f",
+    "roundTripReport": "95e345d3db4cbaf6638534a0b9b2e1c97f4250ba5e65f70840fe4a86b878d149"
+  },
+  "measured": {
+    "triangles": 348,
+    "materials": 1,
+    "textures": 0,
+    "joints": 0
+  },
+  "roundTripReport": "art/3d/exports/plant_sproutling_wilt/plant_sproutling_wilt.roundtrip.json"
+}

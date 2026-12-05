@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "assetId": "tile_meadow_ground_1",
+  "tool": {
+    "blender": "5.2.0 LTS",
+    "mode": "factory-startup disposable import"
+  },
+  "sourceGlbSha256": "4643e958f172593110dab43684d642a710f685bb543604edbf31f6dcfaf1a7cf",
+  "checks": {
+    "importCompleted": true,
+    "embeddedResourcesOnly": true,
+    "root": "ROOT_tile_meadow_ground_1",
+    "dimensionsMeters": [
+      1.0,
+      0.12,
+      1.0
+    ],
+    "materials": [
+      "MAT_tile_meadow_ground_1_ground"
+    ],
+    "joints": [],
+    "clips": [],
+    "counts": {
+      "triangles": 12,
+      "materials": 1,
+      "joints": 0,
+      "textures": 0
+    }
+  },
+  "pass": true,
+  "errors": []
+}

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "assetId": "tile_uni_tilled_dry",
+  "tool": {
+    "blender": "5.2.0 LTS",
+    "mode": "factory-startup disposable import"
+  },
+  "sourceGlbSha256": "7fa7046fe6ddc5121eceb74cd32297f25c8a4279c32d01852edea402e4b7fd33",
+  "checks": {
+    "importCompleted": true,
+    "embeddedResourcesOnly": true,
+    "root": "ROOT_tile_uni_tilled_dry",
+    "dimensionsMeters": [
+      1.0,
+      0.1,
+      1.0
+    ],
+    "materials": [
+      "MAT_tile_uni_tilled_dry_ground"
+    ],
+    "joints": [],
+    "clips": [],
+    "counts": {
+      "triangles": 48,
+      "materials": 1,
+      "joints": 0,
+      "textures": 0
+    }
+  },
+  "pass": true,
+  "errors": []
+}

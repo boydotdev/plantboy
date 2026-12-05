@@ -1,0 +1,37 @@
+node_modules/
+.npm-cache/
+dist/
+dist-types/
+.vite/
+coverage/
+.tsbuildinfo
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+.plantboy-deploy-commit
+npm-debug.log*
+# Blender's rolling local-save backup; canonical sources are the .blend files.
+*.blend1
+
+# Task 1346: the Godot editor, export templates, imported resources, and Web export are all
+# reproducible from spikes/godot-web/tools. Keep the 1.4 GiB official template cache local.
+spikes/godot-web/.toolchain/
+spikes/godot-web/.godot/
+spikes/godot-web/build/
+
+# The retired Godot candidate source is tracked for audit history; editor state, pinned tool
+# downloads, import caches, and temporary headless exports remain reproducible local derivatives.
+engine/godot/.toolchain/
+engine/godot/.godot/
+engine/godot/.export.*/
+engine/godot/assets/*.glb.import
+
+# Local art tooling and screenshot iteration output.
+.local-art/
+.local-qa/
+art/clay/renders/

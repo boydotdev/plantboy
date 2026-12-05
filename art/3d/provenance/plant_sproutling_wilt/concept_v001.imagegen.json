@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "assetId": "plant_sproutling_wilt",
+  "createdAt": "2026-08-05T16:42:02Z",
+  "tool": {
+    "surface": "Codex built-in image_gen",
+    "skill": "imagegen",
+    "mode": "generate",
+    "model": null,
+    "seed": null,
+    "toolPath": "functions.exec -> image_gen__imagegen"
+  },
+  "interpretation": "art/3d/concepts/plant_sproutling_wilt/interpretation_v001.md",
+  "approval": {
+    "status": "approved",
+    "by": null,
+    "at": "2026-08-05T16:42:02Z",
+    "basis": "task_1345_proof_pack_authorization"
+  },
+  "purpose": "approved_stylized_concept",
+  "prompt": "Use case: stylized-concept\nAsset type: editable Blender modeling concept for the engine-neutral GLB proof asset plant_sproutling_wilt\nInput images: Image 1 is the primary style and silhouette reference, art/reference/plantboy_style_lock.png; Image 2 is the secondary environment, material, and mood reference, art/reference/plantboy_key_art_source.png; Image 3 is the semantic-state reference, plant_sproutling_wilt.png.\nPrimary request: Create an original clean stylized 3D maquette concept for Sproutling in its wilt state, still recognizably the mature round leaf plant but sorrowfully drooped, at approximately 0.78 m wide \u00d7 0.64 m tall \u00d7 0.78 m deep.\nScene/backdrop: uncluttered matte warm-light-gray studio background with a thin visible contact line; no environment.\nSubject: the same round Sproutling species with its body gently sagged, exactly two broad crown leaves collapsed downward and outward, a small tired sad face still readable, muted/desaturated leaf greens with a restrained rot-shade tint, and the same compact circular soil-contact base.\nStyle/medium: original handcrafted storybook low-poly 3D game maquette; chunky rounded toy-like silhouette, smooth faceted geometry, not pixel art.\nComposition/framing: full subject in a neutral still wilted pose, front three-quarter concept view, fully visible silhouette.\nLighting/mood: soft top-left/NW studio light, sympathetic but not scary, no obscuring shadow.\nColor palette: dusty leaf green, muted soil brown, controlled rot/shade purple, subtle cream highlight; no black decay.\nMaterials/textures: matte leaf surface with direction-neutral subtle veins, soft rough soil.\nText (verbatim): \"\"\nConstraints: Preserve Sproutling identity and approximately 80% of the mature silhouette while clearly collapsing the crown; exactly two drooped leaves; face remains but feels tired; no flower, fruit, arms, tools, pot, extra props, extra characters, scenery, text, logo, watermark, platform, cast shadow, third-party character, or copyrighted input.\nAvoid: faceless husk, gore, rot tentacles, thorns, pixel-art rendering, voxel cubes, pixel stair-step outlines, photorealism.",
+  "inputs": [
+    {
+      "path": "art/reference/plantboy_style_lock.png",
+      "role": "style_reference",
+      "sha256": "bc93c88ed2fd16f94a722b31e749e69d3a2e65f7a7c478861bd7d231f15c89f4"
+    },
+    {
+      "path": "art/reference/plantboy_key_art_source.png",
+      "role": "mood_reference",
+      "sha256": "850aa4d7e7c212391e080f6038d91ad8ac002da7b589ce50b904ec62a8bec520"
+    },
+    {
+      "path": "art/src/plants/plant_sproutling_wilt.png",
+      "role": "semantic_state_reference",
+      "sha256": "2212d089a758cfdd62bc287c1119213a161686b311af7dade470d94572d99673"
+    }
+  ],
+  "output": {
+    "path": "art/3d/concepts/plant_sproutling_wilt/concept_v001.png",
+    "sha256": "cda2e6147ae1d0f9ec6dd8801974f5b04b89a1a0b367fade9a43283bfb5fdc7c"
+  }
+}

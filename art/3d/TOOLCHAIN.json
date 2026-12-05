@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "exportProfile": "plantboy_gltf_core_v1",
+  "gltf": {
+    "version": "2.0.1",
+    "format": "glTF Binary (.glb)",
+    "axes": "+Y up, +Z forward, right-handed",
+    "unit": "meter"
+  },
+  "blender": {
+    "version": "5.2.0 LTS",
+    "platform": "macos-arm64",
+    "installer": {
+      "file": "blender-5.2.0-macos-arm64.dmg",
+      "sha256": "ed4d8390166dec5ea0a2813a03db6221f206ce016442be7f59f41d760972568a",
+      "source": "https://download.blender.org/release/Blender5.2/blender-5.2.0-macos-arm64.dmg"
+    }
+  },
+  "node": {
+    "version": "24.11.1",
+    "npm": "11.6.2",
+    "installer": {
+      "file": "node-v24.11.1-darwin-arm64.tar.gz",
+      "sha256": "b05aa3a66efe680023f930bd5af3fdbbd542794da5644ca2ad711d68cbd4dc35",
+      "source": "https://nodejs.org/dist/v24.11.1/node-v24.11.1-darwin-arm64.tar.gz"
+    }
+  },
+  "validator": {
+    "package": "gltf-validator",
+    "version": "2.0.0-dev.3.10",
+    "integrity": "sha512-odJ4k0tRkGXiDGn78yDBg+fBbAIvBnXxh3RwAta0emSxGtyagFE8B4xELB1oYe3S5RD8Ci3uZAsZaascH2LAEQ=="
+  },
+  "compression": {
+    "draco": false,
+    "meshopt": false,
+    "quantization": false,
+    "ktx2": false,
+    "webp": false
+  },
+  "generatedAt": "2026-08-05T16:42:02Z"
+}
